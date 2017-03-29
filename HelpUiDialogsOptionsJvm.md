@@ -15,8 +15,8 @@ Good values for this field could be:
 
 Unlike the other ZAP options these are held in the file ".ZAP\_JVM.properties" in the user's default ZAP directory, which depends on the OS being used:
 
- *  Windows 7/8: C:\\Users\\*&lt;username>*\\OWASP ZAP
- *  Windows XP: C:\\Documents and Settings\\*&lt;username>*\\OWASP ZAP
+ *  Windows 7/8: C:\\Users\\*<username>*\\OWASP ZAP
+ *  Windows XP: C:\\Documents and Settings\\*<username>*\\OWASP ZAP
  *  Linux: ~/.ZAP
  *  Mac OS: ~/Library/Application Support/ZAP
 
@@ -48,11 +48,11 @@ Note that these options are not used when starting ZAP via the Windows exe.
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="http://docs.oracle.com/javase/7/docs/technotes/tools/windows/java.html#CBBIJCHG" rel="nofollow">Java 7 options</a></td>
+   <td><a href="https://docs.oracle.com/javase/7/docs/technotes/tools/windows/java.html#CBBIJCHG" rel="nofollow">Java 7 options</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="http://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html#BABDJJFI" rel="nofollow">Java 8 options</a></td>
+   <td><a href="https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html#BABDJJFI" rel="nofollow">Java 8 options</a></td>
   </tr> 
  </tbody>
 </table>

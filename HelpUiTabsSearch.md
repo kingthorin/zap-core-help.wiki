@@ -22,22 +22,14 @@ Right clicking on a node will bring up a menu which will allow you to:
 
 The Attack menu has the following submenus:
 
-#### Active Scan Site ####
+#### Active Scan... ####
 
-This will initiate an [active scan][] of the whole of the site containing the selected node.
-The [Active Scan tab][] will be display and will show the progress of the scan.
-
-
-#### Active Scan Node ####
-
-This will initiate an [active scan][] of just the node selected.
-The [Active Scan tab][] will be display and will show the progress of the scan.
+This will launch the [Active Scan dialog][] which allows you to initiate an [active scan][] with the starting point set to the request you selected.
 
 
-#### Spider Site ####
+#### Spider... ####
 
-This will initiate a [spider][] of the whole of the site containing the selected node.
-The [Spider tab][] will be display and will show the progress of the scan.
+This will launch the [Spider dialog][] which allows you to initiate the [spider][] with the starting point set to the request you selected.
 
 
 ### Include in Context ###
@@ -124,10 +116,10 @@ This will open the URL of the selected node in your default browser.
 [108.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/108.png
 [Request]: HelpUiTabsRequest
 [Response tabs]: HelpUiTabsResponse
+[Active Scan dialog]: HelpUiDialogsAdvascan
 [active scan]: HelpStartConceptsAscan
-[Active Scan tab]: HelpUiTabsAscan
+[Spider dialog]: HelpUiDialogsSpider
 [spider]: HelpStartConceptsSpider
-[Spider tab]: HelpUiTabsSpider
 [context]: HelpStartConceptsContexts
 [Session Contexts]: HelpUiDialogsSessionContexts
 [Session Context Authentication]: HelpUiDialogsSessionContext-auth

@@ -135,10 +135,6 @@ However they can be added back in, to prevent this use the 'Exclude from' menus.
 This will bring up the [Add Break Point dialog][] which allows you to set a break point on that URL.
 
 
-### Scan this History ###
-
-This will perform an [active scan][] against the URL related to the selected request.
-
 ### Alerts for this node ###
 
 If the URL selected has [alerts][] associated with it then they will be listed under this menu.

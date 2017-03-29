@@ -1,32 +1,71 @@
 # Command Line #
 
+To run ZAP via the command line, you will need to locate the ZAP startup script.
+**Windows:**
+
+
+``````````
+C:\Program Files (x86)\OWASP\Zed Attack Proxy\zap.bat
+``````````
+
+**Mac:**
+
+
+``````````
+/Applications/OWASP\ ZAP.app/Contents/Java/zap.sh
+``````````
+
+**Linux:**
+`zap.sh` will be below the directory where ZAP was installed.
+
+Alternatively, you can run the JAR file directly:
+
+
+``````````
+java -jar zap.jar
+``````````
+
+All options below can be passed to any of these.
+
+## Options ##
+
 ZAP supports the following command line options:
 
 <table> 
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-cmd</td>
-   <td>Runs ZAP 'inline', ie without starting the UI or a daemon</td>
+   <td>-version</td>
+   <td>Reports the ZAP version</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-config</td>
-   <td>Overrides the specified key=value pair in the configuration file</td>
+   <td>-cmd</td>
+   <td>Run inline (exits when command line options complete)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>-daemon</td>
-   <td>Starts ZAP in 'daemon' mode, ie without a UI</td>
+   <td>Starts ZAP in daemon mode, ie without a UI</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-dir</td>
+   <td>-config &lt;kvpair&gt;</td>
+   <td>Overrides the specified key=value pair in the configuration file</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-configfile &lt;path&gt;</td>
+   <td>Overrides the key=value pairs with those in the specified properties file</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-dir &lt;dir&gt;</td>
    <td>Uses the specified directory instead of the default one</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-installdir</td>
+   <td>-installdir &lt;dir&gt;</td>
    <td>Overrides the code that detects where ZAP has been installed with the specified directory</td>
   </tr> 
   <tr>
@@ -37,44 +76,84 @@ ZAP supports the following command line options:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>-help</td>
-   <td>The same as -h </td>
+   <td>The same as -h</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-host</td>
-   <td>Overrides the host used for proxying specified in the configuration file</td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-port</td>
-   <td>Overrides the port used for proxying specified in the configuration file</td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-version</td>
-   <td>Reports the ZAP version</td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-newsession</td>
+   <td>-newsession &lt;path&gt;</td>
    <td>Creates a new session at the given location</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>-session</td>
+   <td>-session &lt;path&gt;</td>
    <td>Opens the given session after starting ZAP</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-host &lt;host&gt;</td>
+   <td>Overrides the host used for proxying specified in the configuration file</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-port &lt;port&gt;</td>
+   <td>Overrides the port used for proxying specified in the configuration file</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-lowmem</td>
+   <td>Use the database instead of memory as much as possible - this is still experimental</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-experimentaldb</td>
+   <td>Use the experimental generic database code, which is not surprisingly also still experimental</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addoninstall &lt;addon&gt;</td>
+   <td>Install the specified add-on from the ZAP Marketplace</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addoninstallall</td>
+   <td>Install all available add-ons from the ZAP Marketplace</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addonuninstall &lt;addon&gt;</td>
+   <td>Uninstall the specified add-on</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addonupdate</td>
+   <td>Update all changed add-ons from the ZAP Marketplace</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addonlist</td>
+   <td>List all of the installed add-ons</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-script &lt;script&gt;</td>
+   <td>Run the specified script (file system path) if command line/daemon, or just load it if GUI</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-last_scan_report &lt;path&gt;</td>
+   <td>Generate the 'Last Scan Report' into the specified path</td>
   </tr> 
  </tbody>
 </table>
 
 
-The options '-session' and '-newsession' are mutually exclusive. An error will be shown and ZAP exit (if not in GUI) when both options are set.
-Relative paths to session file are resolved against the "session" directory located in ZAP's home directory (default or specified with -dir option).
+The options `-session` and `-newsession` are mutually exclusive. An error will be shown and ZAP exit (if not in GUI) when both options are set.
+Relative paths to session file are resolved against the "session" directory located in ZAP's home directory (default or specified with `-dir` option).
 Configuration keys should be specified using the dot notation based their location in the XML of the configuration file, eg:
 
 
 ``````````
--config api.key=12345 -config connection.timeoutInSecs=60
+<zap-script> -config api.key=12345 -config connection.timeoutInSecs=60
 ``````````
 
 Note that add-ons can add extra command line options.
@@ -84,12 +163,12 @@ Examples:
  *  Start ZAP in 'daemon' mode with a new session created at a given path:
     
     ``````````
-    -daemon -newsession session
+    <zap-script> -daemon -newsession session
     ``````````
  *  Create a report of the last scan of an existing session and exit ZAP once finished:
     
     ``````````
-    -last_scan_report /path/to/save/report.xml -session /path/to/existing/session -cmd
+    <zap-script> -last_scan_report /full/path/to/save/report.xml -session /full/path/to/existing/session -cmd
     ``````````
 
 ## See also ##

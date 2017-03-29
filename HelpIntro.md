@@ -56,7 +56,7 @@ ZAP is a fork of the open source variant of the [Paros Proxy][].
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="http://en.wikipedia.org/wiki/Proxy_server" rel="nofollow">Wikipedia entry for proxies</a></td>
+   <td><a href="https://en.wikipedia.org/wiki/Proxy_server" rel="nofollow">Wikipedia entry for proxies</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>

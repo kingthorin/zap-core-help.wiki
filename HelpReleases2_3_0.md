@@ -75,7 +75,7 @@ Many of the release quality active and passive scanning rules have been improved
 
  *  A new option to stop individual scan rules without stopping the whole scan
  *  A new toolbar button that allows you to quickly and easily record Zest scripts.
- *  A new group for sharing ZAP scripts (http://groups.google.com/group/zaproxy-scripts) has been created.
+ *  A new group for sharing ZAP scripts (https://groups.google.com/group/zaproxy-scripts) has been created.
  *  The ability to spider applications based on source control metadata (SVN and Git) exposed via a web server
  *  The ability to force breaks from within Proxy scripts
 
@@ -314,6 +314,7 @@ Many of the release quality active and passive scanning rules have been improved
  *  Issue 1112 : Change ZAP (core) to support new add-on dir structure
  *  Issue 1113 : Change add-on dir structure (help and resources)
  *  Issue 1118 : Alerts Tab can get out of sync
+ *  Issue 1119 : Spider doesn't detect multiple forms on the same URL
  *  Issue 1120 : Uninstall add-on fails if rules use message bundle in uninstall
  *  Issue 1121 : Scan progress dialog can cause UI freezes
  *  Issue 1122 : Add-on additional info

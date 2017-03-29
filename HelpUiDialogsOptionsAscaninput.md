@@ -11,6 +11,7 @@ The request elements that the active scanner will target:
 #### URL Query String ####
 
 Key value pairs in the request URL query, ie after the `?`.
+If there are no query parameters then an arbitrary one will be tested.
 
 #### POST Data ####
 

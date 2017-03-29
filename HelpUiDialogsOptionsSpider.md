@@ -18,6 +18,12 @@ The spider is multi-threaded and this is the number that defines the maximum num
 
 The maximum length of time that the spider should run for, measured in minutes. Zero (the default) means that the spider will run until it has found all of the links that it is able to.
 
+### Maximum children to crawl ###
+
+This parameter limits the number of children that will be crawled at every node in the tree.
+This is useful for data driven applications that have large numbers of 'pages' that are in fact exactly the same code but containing different data, for example from a database.
+By default this is set to zero which means there are no limits applied to the number of child nodes crawled.
+
 ### Domain Pattern ###
 
 The normal behavior of the spider is to only follow links to resources found on the same domain as the page where the scan started. However, this option allows you to define additional domains that are considered "in scope" during the crawling process. Pages on these domains are processed during the scan.

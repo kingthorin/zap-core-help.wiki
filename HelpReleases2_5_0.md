@@ -105,6 +105,7 @@ Note that some existing components will also have new operations, see the [API W
 
  *  Issue 1529 : TestExternalRedirect Missing Use Case plus Performance and FP Improvements
  *  Issue 1597 : Java 8 - Mac OS/X package
+ *  Issue 1639 : XSS False Negative on script injections into the Referer HTTP header
  *  Issue 1786 : Activescan Scripts Silent Failure
  *  Issue 1801 : URL StandardParameterParser not working correctly with QueryString
  *  Issue 1848 : VariantURLQuery throwing exceptions on active scan

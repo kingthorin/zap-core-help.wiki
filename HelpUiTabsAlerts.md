@@ -18,6 +18,12 @@ Allows to show only the alerts of the [Sites tab][] selected tree node.
 
 **Note:** Selecting one filter will disable the other as they are mutually exclusive.
 
+### ![018.png][]  Edit Alert ###
+
+Will display the [Add Alert][] dialog which will allow you to change the alert details, for the selected alert.
+
+**Note:** If multiple alerts are selected in the tree, the most recently selected item is edited.
+
 ## Right click menu ##
 
 Right clicking on a node will bring up a menu which will allow you to:
@@ -47,4 +53,5 @@ This will bring up the [Resend dialog][] which allows you to resend the request 
 [094.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/094.png
 [earth-grey.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/earth-grey.png
 [Sites tab]: HelpUiTabsSites
+[018.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/018.png
 [Resend dialog]: HelpUiDialogsResend

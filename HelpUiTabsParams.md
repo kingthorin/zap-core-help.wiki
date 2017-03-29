@@ -1,19 +1,20 @@
 # Params tab #
 
-This shows a summary of the parameters a site uses.
+This shows a summary of the parameters and response header fields a site uses.
 
 Sites can be selected via the toolbar or the [Sites tab][].
+
 For each parameter you can see:
 
 <table> 
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td>The type - Cookie, FORM or URL</td>
+   <td>The type - Cookie, FORM, URL, or Header</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td>The name of the parameter</td>
+   <td>The name of the parameter (or response header)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 

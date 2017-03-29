@@ -169,6 +169,8 @@ Please be aware that the Plugin ID for the External Redirect scanner has changed
  *  Issue 1420 : Change spider's URLCanonicalizer to skip URIs without authority
  *  Issue 1427 : Standardize on \[Cancel\] \[OK\] button order
  *  Issue 1433 : Spider Select target not selected automatically
+ *  Issue 1439 : button to show/hide only context/scoped sites in site tab
+ *  Issue 1445 : Session Properties shows Context ID not Context Name
  *  Issue 1446 : Downloaded addons failure not handled correctly.
  *  Issue 1447 : Update RSyntaxTextArea library
  *  Issue 1449 : Resend / Manual Request help out of date

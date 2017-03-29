@@ -16,29 +16,14 @@ Manual penetration testing should always be performed in addition to active scan
 Active scanning is configured using the [Options Active Scan screen][].
 You can also define as many scan policies as you like - these define exactly which rules are run and how they work.
 
-## Accessed via ##
+## Configured via ##
 
 <table> 
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> <a href="HelpUiTabsAscan" rel="nofollow">Active Scan tab</a></td>
-   <td></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> <a href="HelpUiTabsSites" rel="nofollow">Sites tab</a></td>
-   <td>'Attack/Active Scan site' right click menu item</td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> <a href="HelpUiTabsSites" rel="nofollow">Sites tab</a></td>
-   <td>'Attack/Active Scan node' right click menu item</td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> <a href="HelpUiTabsHistory" rel="nofollow">History tab</a></td>
-   <td>'Scan this History' right click menu item</td>
+   <td> <a href="HelpUiDialogsScanpolicymgr" rel="nofollow">Scan Policy Manager Dialog</a></td>
+   <td>which allows you to manage the scan policies</td>
   </tr> 
  </tbody>
 </table>
@@ -61,11 +46,6 @@ You can also define as many scan policies as you like - these define exactly whi
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> <a href="HelpStartConceptsPscan" rel="nofollow">Passive scanning</a></td>
    <td></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> <a href="HelpUiDialogsScanpolicymgr" rel="nofollow">Scan Policy Manager Dialog</a></td>
-   <td>which allows you to manage the scan policies</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>

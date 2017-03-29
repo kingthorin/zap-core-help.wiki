@@ -12,6 +12,10 @@ This will significantly reduce the size of the report as duplicated information 
 The maximum number of alert instances to include in a report.
 A value of zero is treated as unlimited.
 
+### Alert overrides file ###
+
+The full name of a properties file that specifies any [alert overrides][] that you want to apply.
+
 ## See also ##
 
 <table> 
@@ -28,3 +32,6 @@ A value of zero is treated as unlimited.
   </tr> 
  </tbody>
 </table>
+
+
+[alert overrides]: HelpStartConceptsAlerts#alertoverrides

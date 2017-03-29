@@ -1,6 +1,6 @@
 # Options Passive Scan Tags screen #
 
-This screen allows you to configure the [tags][] that are added by the [passive scaner][].
+This screen allows you to configure the [tags][] that are added by the [passive scanner][].
 
 You can add, modify and remove the tags via the appropriate buttons.
 
@@ -23,4 +23,4 @@ You can add, modify and remove the tags via the appropriate buttons.
 
 
 [tags]: HelpStartConceptsTags
-[passive scaner]: HelpStartConceptsPscan
+[passive scanner]: HelpStartConceptsPscan

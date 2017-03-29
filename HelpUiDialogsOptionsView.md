@@ -96,7 +96,7 @@ This setting will only take effect when ZAP is restarted.
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html</td>
+   <td> https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html</td>
    <td>For details of Java's SimpleDateFormat.</td>
   </tr> 
  </tbody>

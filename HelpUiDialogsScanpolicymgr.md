@@ -34,6 +34,16 @@ The Export button allows you to export a scan policy so that you can import it i
    <td><a href="HelpUiTlmenuAnalysis" rel="nofollow">Top level Analyse menu</a></td>
    <td>'Scan Policy Manager ...' menu item</td>
   </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td><a href="HelpUiTltoolbar" rel="nofollow">Top Level Toolbar</a></td>
+   <td>'Scan Policy Manager ...' button</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td><a href="HelpUiTabsAscan" rel="nofollow">Active Scan tab</a></td>
+   <td>'Scan Policy Manager ...' button</td>
+  </tr> 
  </tbody>
 </table>
 

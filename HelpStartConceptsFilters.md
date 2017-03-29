@@ -1,9 +1,10 @@
 # Filters #
 
+**NOTE: Filters have in effect been replaced by Replacer add-on and scripts which are more powerful and flexible.
+Filters will be removed in a future version of ZAP.**
+
 Filters add extra features that can be applied to every request and response.
 By default no filters are initially enabled. Enabling all of the filters may slow down the proxy.
-Future versions of the ZAP User Guide will document the default filters in detail.
-
 
 Filters are configured via the [Filters dialog][].
 

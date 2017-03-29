@@ -41,6 +41,45 @@ Alerts can be raised by various ZAP components, including but not limited to: [a
 Alerts are flagged in the [History tab][] with a flag which indicates the highest risk alert.
 All alerts are listed in the [Alerts tab][] and a count of the total number of alerts by risk is shown in the [footer][].
 
+## Alert overrides ##
+
+Alerts raised by ZAP include both generic and specific information about the alerts raised. The specific information relates directly to the potential issue found, such as the URL and the parameter affected. The generic information includes things like a description and links to related online resources.
+
+You can replace or add to the generic information using an 'alert override' configuration file. This allows you to include information that is specific to your company such as mandated policies, internal links or advice for specific technologies you use.
+
+An alert override configuration file is a UTF-8 property file containing just the information you would like to change. Lines starting with '\#' are treated as comments and ignored.
+
+The format is:
+
+``````````
+<alertid>.<property> = [ + | - ] <your information>
+``````````
+
+The following properties are supported:
+
+ *  name
+ *  description
+ *  solution
+ *  otherInfo
+ *  reference
+
+For example
+
+``````````
+# 40012 = Reflected XSS
+40012.solution = Follow our company specific guidelines at http://internet.example.com/xss.html
+``````````
+
+If the value starts with a '+' then it is appended to the existing information.
+If it starts with a '-' then it is prepended to the existing information.
+If it does not start with a '+' or '-' then it replaces the existing information.
+
+The alert override configuration file can be specified via the [Options Alert screen][] or using the [command line][] option:
+
+``````````
+-config alert.overridesFilename=<filename>
+``````````
+
 ## See also ##
 
 <table> 
@@ -65,3 +104,5 @@ All alerts are listed in the [Alerts tab][] and a count of the total number of a
 [History tab]: HelpUiTabsHistory
 [Alerts tab]: HelpUiTabsAlerts
 [footer]: HelpUiFooter
+[Options Alert screen]: HelpUiDialogsOptionsAlert
+[command line]: HelpCmdline

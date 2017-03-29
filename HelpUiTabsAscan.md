@@ -2,6 +2,8 @@
 
 The Active Scan tab allows you to perform an [active scan][].
 
+The 'Scan Policy Manager' button ![equalizer.png][] shows the [Scan Policy Manager][] dialog which allows configuration of [scan policies][].
+
 The 'New Scan' button launches the [Active Scan dialog][] which allows you to specify exactly what should be scanned.
 
 The toolbar provides a set of buttons which allow you to start, stop, pause and resume the scan selected.
@@ -68,6 +70,9 @@ This will open the URL of the selected node in your default browser.
 
 
 [active scan]: HelpStartConceptsAscan
+[equalizer.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/equalizer.png
+[Scan Policy Manager]: HelpUiTabsDialogsScanpolicymgr
+[scan policies]: HelpStartConceptsScanpolicy
 [Active Scan dialog]: HelpUiDialogsAdvascan
 [system-monitor.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/system-monitor.png
 [Scan Progress dialog]: HelpUiDialogsScanprogress

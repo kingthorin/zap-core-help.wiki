@@ -24,8 +24,8 @@ In order to perform the authentication of a user on a website / in a webapp, the
  <tbody>
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td><a href="http://youtu.be/cR4gw-cPZOA" rel="nofollow">Youtube tutorial</a></td> 
-   <td>of the Authentication, Session Management and Users Management features of ZAP [external link to http://youtu.be/cR4gw-cPZOA].</td> 
+   <td><a href="https://youtu.be/cR4gw-cPZOA" rel="nofollow">Youtube tutorial</a></td> 
+   <td>of the Authentication, Session Management and Users Management features of ZAP [external link to https://youtu.be/cR4gw-cPZOA].</td> 
   </tr> 
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 

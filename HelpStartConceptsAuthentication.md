@@ -60,9 +60,9 @@ A configuration example showing how to fully configure a webapp that uses *form-
 4.  go to ZAP and identify the request that was done for the login (most usually it's a HTTP POST request containing the username and the password and possibly other elements)
 5.  right click on the request and Flag as Context... Form-based Auth Login Request
 6.  a window will be opened already containing the request URL and the parameters (if any). Use the dropdown options to select which of the parameters correspond to the username and to the password
-7.  then you need to tell ZAP how to identify whether an authentication succeeded or not. You can do this by setting logged in or logged indicators. These are regex patterns which, if found in a response, tell ZAP whether it's authenticated or not (e.g. presence of a http://example.com/logout link or the presence of a 'Welcome, User X'). Only one of them is necessary. To set one of them, either type the regex directly in the Session Properties -> Authentication -> Logged In Indicator, either find an authenticated message in the Sites Tree, select it, open the Response View and select the text you wish to define as the indicator using the mouse and select the Flag as Context... Logged in indicator right-click menu option.
+7.  then you need to tell ZAP how to identify whether an authentication succeeded or not. You can do this by setting logged in or logged out indicators. These are regex patterns which, if found in a response, tell ZAP whether it's authenticated or not (e.g. presence of a http://example.com/logout link or the presence of a 'Welcome, User X'). Only one of them is necessary. To set one of them, either type the regex directly in the Session Properties -> Authentication -> Logged In Indicator, either find an authenticated message in the Sites Tree, select it, open the Response View and select the text you wish to define as the indicator using the mouse and select the Flag as Context... Logged in indicator right-click menu option.
 8.  define as many users as you need in the Session Properties -> Users section.
-9.  after this step, various actions are available in ZAP. For example, you now have a new right click option: Attack -> Spider Context As User. Or, using the Forced User Mode, you can force all the interactions that go through ZAP for a given Context to be from the perspective of a User. The User Forced Mode is enabled via the previous-to-last button in the toolbar (the one with the user and the lock) and is configured via Session Properties -> Forced User Mode.
+9.  after this step, various actions are available in ZAP. For example, you can now select the user in [Spider dialogue][]. Or, using the Forced User Mode, you can force all the interactions that go through ZAP for a given Context to be from the perspective of a User. The User Forced Mode is enabled via the previous-to-last button in the toolbar (the one with the user and the lock) and is configured via Session Properties -> Forced User Mode.
 
 Most of the steps above apply as well for other authentication methods. The only things that change when trying to configure authentication using a different method are steps 3, 4, 5 and 6. Instead of these, select the authentication method required from the drop-down list and configure it as needed. More details about configuring each type of authentication can be above and [here][].
 
@@ -84,8 +84,8 @@ Most of the steps above apply as well for other authentication methods. The only
  <tbody>
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td><a href="http://youtu.be/cR4gw-cPZOA" rel="nofollow">Youtube tutorial</a></td> 
-   <td>of the Authentication, Session Management and Users Management features of ZAP [external link to http://youtu.be/cR4gw-cPZOA].</td> 
+   <td><a href="https://youtu.be/cR4gw-cPZOA" rel="nofollow">Youtube tutorial</a></td> 
+   <td>of the Authentication, Session Management and Users Management features of ZAP [external link to https://youtu.be/cR4gw-cPZOA].</td> 
   </tr> 
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
@@ -115,4 +115,5 @@ Most of the steps above apply as well for other authentication methods. The only
 [Users]: HelpStartConceptsUsers
 [Session Properties]: HelpUiDialogsSessionContexts#auth
 [session management method]: HelpStartConceptsSessionManagement
+[Spider dialogue]: HelpUiDialogsSpider
 [here]: HelpUiDialogsSessionContexts

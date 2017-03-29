@@ -16,10 +16,22 @@ Increasing the number of threads will speed up the scan but may put extra strain
 The number of results that will be shown in the Active Scan tab.
 Displaying a large number of results can significantly increase the time a scan takes.
 
+### Maximum rule duration (min, 0 is unlimited) ###
+
+The maximum time any individual rule can run for in minutes. Zero means no limit. This can be used to prevent rules that are taking an excessive amount of time.
+
+### Maximum scan duration (min, 0 is unlimited) ###
+
+The maximum time that the whole scan can run for in minutes. Zero means no limit. This can be used to ensure that a scan is completed around a set time.
+
 ### Delay when scanning in milliseconds ###
 
 The delay in milliseconds between each request.
 Setting this to a non zero value will increase the time an active scan takes, but will put less of a strain on the target host.
+
+### Inject plugin ID in header for all active scan requests ###
+
+If this option is selected the active scanner will inject the request header `X-ZAP-Scan-ID` with the ID of the scanner that's sending the HTTP requests.
 
 ### Handle anti CSRF tokens ###
 
@@ -46,7 +58,8 @@ The [Scan Policy][] that is used for scanning in Attack [mode][].
 
 ### Max progress chart in mins ###
 
-The maximum time in minutes for which response codes will be charted in the [Scan Progress dialog][], with zero meaning no limit.
+The maximum time in minutes for which response codes will be charted in the [Scan Progress dialog][].
+To disable the chart the option should be set to zero minutes.
 
 ## See also ##
 

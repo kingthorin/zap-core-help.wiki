@@ -113,12 +113,16 @@ This button is only enabled when a request or response is trapped.
 
 This displays the [Add break point][] dialog which allows you to specify the criteria for a [break point][].
 
+## ![equalizer.png][]  Scan Policy Manager... ##
+
+Shows the [Scan Policy Manager][] dialog which allows configuration of [scan policies][].
+
 ## ![block.png][]  Manage Add-ons ##
 
 This shows the [Manage Add-ons][] dialog which allows you to discover, install and update add-ons from the online marketplace.
 It also allows you to uninstall add-ons.
 
-## ![forcedUserOff.png][] /  ![forcedUserOn.png][]  Force User Mode On / Off ##
+## ![forcedUserOff.png][] /  ![forcedUserOn.png][]  Forced User Mode On / Off ##
 
 This switches forced user mode on and off.
 The button is only enabled when you have defined a forced user for at least one [context][], which can be done via the [Session Contexts][] dialog.
@@ -183,6 +187,9 @@ Note that [add-ons][] can add additional buttons.
 [150.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/150.png
 [break_add.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/break_add.png
 [Add break point]: HelpUiDialogsAddbreak
+[equalizer.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/equalizer.png
+[Scan Policy Manager]: HelpUiDialogsScanpolicymgr
+[scan policies]: HelpStartConceptsScanpolicy
 [block.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/block.png
 [Manage Add-ons]: HelpUiDialogsManageaddons
 [forcedUserOff.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/forcedUserOff.png

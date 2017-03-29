@@ -2,15 +2,7 @@
 
 The spider is a tool that is used to automatically discover new resources (URLs) on a particular Site. It begins with a list of URLs to visit, called the seeds, which depends on how the Spider is started. The Spider then visits these URLs, it identifies all the hyperlinks in the page and adds them to the list of URLs to visit and the process continues recursively as long as new resources are found.
 
-There are 4 methods of starting the Spider, differentiated by the seed list with which it starts:
-
- *  Spider Site - The seed list contains all the existing URIs already found for the selected site.
- *  Spider Subtree - The seed list contains all the existing URIs already found and present in the subtree of the selected node.
- *  Spider URL - The seed list contains only the URI corresponding to the selected node (in the Site Tree).
- *  Spider all in Scope - The seed list contains all the URIs the user has selected as being 'In Scope'.
- *  Spider all in Context... - The seed list contains all the URIs user has selected as being in the selected context.
-
-*More details can be found below, in the "Accessed via" section* 
+The Spider can configured and started using the [Spider dialogue][].
 
 During the processing of an URL, the Spider makes a request to fetch the resource and then parses the response, identifying hyperlinks. It currently has the following behavior when processing types of responses:
 
@@ -72,5 +64,6 @@ The spider is configured using the [Spider Options screen][Options Spider screen
 </table>
 
 
+[Spider dialogue]: HelpUiDialogsSpider
 [HTML 5.0 input types]: http://www.w3schools.com/html5/html5_form_input_types.asp
 [Options Spider screen]: HelpUiDialogsOptionsSpider

@@ -37,6 +37,11 @@ It include the following screens:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td><a href="HelpUiDialogsOptionsCallback" rel="nofollow">Callback Address</a></td>
+   <td></td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpUiDialogsOptionsCertificate" rel="nofollow">Certificate</a></td>
    <td></td>
   </tr> 
@@ -112,6 +117,16 @@ It include the following screens:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td><a href="HelpUiDialogsOptionsPscanner" rel="nofollow">Passive Scanner</a></td>
+   <td></td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td><a href="HelpUiDialogsOptionsRuleconfig" rel="nofollow">Rule Configuration</a></td>
+   <td></td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpUiDialogsOptionsScript" rel="nofollow">Scripts</a></td>
    <td></td>
   </tr> 
@@ -132,6 +147,11 @@ It include the following screens:
   </tr> 
  </tbody>
 </table>
+
+### Reset to Factory Defaults ###
+
+The 'Reset to Factory Defaults' button resets all of the options to the values that were set when you first ran ZAP. This includes reeseting the host and port that ZAP is listening on and the API key.
+The one configuration item that will not change is the ZAP Root CA Certificate. If you want to change this then you can do that via the [Dynamic SSL Certificate][] screen.
 
 ## Accessed via ##
 
@@ -161,3 +181,6 @@ It include the following screens:
   </tr> 
  </tbody>
 </table>
+
+
+[Dynamic SSL Certificate]: HelpUiDialogsOptionsDynsslcert

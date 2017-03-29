@@ -7,7 +7,7 @@ The following changes were made in this release:
 ### OWASP rebranding ###
 
 ZAP has been accepted as an OWASP project.
-Its homepage is now: http://www.owasp.org/index.php/OWASP\_Zed\_Attack\_Proxy\_Project
+Its homepage is now: https://www.owasp.org/index.php/OWASP\_Zed\_Attack\_Proxy\_Project
 
 ### Brute Force ###
 

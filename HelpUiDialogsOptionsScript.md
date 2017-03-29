@@ -4,7 +4,7 @@ This screen allows you to configure the script options:
 
 ### Directories ###
 
-A list of directories from which scripts will be loaded.
+A list of directories from which scripts will be loaded. ZAP will read (and write) the scripts using the character encoding UTF-8.
 
 The scripts must be in subdirectories named after the relevant script type (such as 'active', 'passive', 'proxy' etc) and must have an appropriate extension for the script language used.
 

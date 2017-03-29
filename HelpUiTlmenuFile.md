@@ -20,10 +20,10 @@ This persists the current session.
 While the session is always stored in a database on disk, it will be lost when ZAP is stopped unless it has been persisted.
 You only need to persist it once - after that all changes will be saved.
 
-### Snapshot Session ###
+### Snapshot Session As... ###
 
 This saves a snapshot of a session that has already been persisted.
-It will use the same filename with a date-time string appended to it.
+It will suggest the same filename as the persisted session with a date-time string appended to it, and allow the user to set whatever name they choose.
 
 
 ### Properties... ###

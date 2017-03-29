@@ -1,5 +1,8 @@
 # Filter dialog #
 
+**NOTE: Filters have in effect been replaced by Replacer add-on and scripts which are more powerful and flexible.
+Filters will be removed in a future version of ZAP.**
+
 This allows you to set [filters][] that are applied to requests and responses.
 
 The following filters are supported by default.

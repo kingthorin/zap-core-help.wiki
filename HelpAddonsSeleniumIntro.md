@@ -4,28 +4,62 @@ The Selenium add-on provides WebDrivers, for other add-ons, to invoke and remote
 
 The following web browsers are supported:
 
- *  Chrome
- *  Firefox - the following versions are known to work: 45 (ESR), 46 and 47.0.1 (older version might work too). Some versions are known to not work, for example, 47.0. Newer versions (≥ 48) require geckodriver.
- *  HtmlUnit
- *  Internet Explorer
- *  Opera
- *  PhantomJS
- *  Safari
+<table> 
+ <tbody>
+  <tr> 
+   <th>Name</th> 
+   <th>ID</th> 
+   <th>Requirements/Notes</th> 
+  </tr> 
+  <tr> 
+   <td>Chrome</td> 
+   <td>chrome</td> 
+   <td>Requires ChromeDriver, if not on the system's PATH, it can be set in the options. For more information on ChromeDriver and how to obtain it refer to the <a href="https://sites.google.com/a/chromium.org/chromedriver/" rel="nofollow">ChromeDriver website</a>. </td> 
+  </tr> 
+  <tr> 
+   <td>Firefox</td> 
+   <td>firefox</td> 
+   <td>The following versions are known to work: 45 (ESR), 46 and 47.0.1 (older version might work too). Some versions are known to not work, for example, 47.0. Newer versions (≥ 48) require geckodriver, it can be set in the options. For more information on geckodriver and how to obtain it refer to the <a href="https://github.com/mozilla/geckodriver" rel="nofollow">geckodriver website</a> (see footer note for caveat when using geckodriver). </td> 
+  </tr> 
+  <tr> 
+   <td>HtmlUnit</td> 
+   <td>htmlunit</td> 
+   <td>Bundled browser, does not have any requirement.</td> 
+  </tr> 
+  <tr> 
+   <td>Internet Explorer</td> 
+   <td>ie</td> 
+   <td>Requires IEDriverServer, if not on the system's PATH, it can be set in the options. For more information on IEDriverServer refer to the <a href="https://code.google.com/p/selenium/wiki/InternetExplorerDriver" rel="nofollow">IEDriverServer website</a> (see footer note for caveat when using Internet Explorer). </td> 
+  </tr> 
+  <tr> 
+   <td>Opera</td> 
+   <td>opera</td> 
+   <td>&nbsp;</td> 
+  </tr> 
+  <tr> 
+   <td>PhantomJS</td> 
+   <td>phantomjs</td> 
+   <td>requires PhantomJS binary, if not on the system's PATH, it can be set in the options. For more information on PhantomJS and how to obtain it refer to the <a href="http://phantomjs.org/" rel="nofollow">PhantomJS website</a> (see footer note for caveat when using PhantomJS). </td> 
+  </tr> 
+  <tr> 
+   <td>Safari</td> 
+   <td>safari</td> 
+   <td>&nbsp;</td> 
+  </tr> 
+ </tbody>
+</table>
 
-To use Firefox, Chrome, Internet Explorer, Opera, PhantomJS and Safari, you must have them installed in your system.
+To use Firefox, Chrome, Internet Explorer, Opera, PhantomJS and Safari, you must have them installed in your system. The ID of the browser can be used to choose the browser when configuring ZAP through the command line or using the ZAP API (for example, to set the AJAX Spider to use one or other browser).
 
-Some of the web browsers require extra configurations, done in [Options Selenium screen][], to access and control them:
+Some of the requirements (e.g. WebDrivers) of the browsers can be configured in the [Options Selenium screen][].
 
- *  Chrome - requires ChromeDriver, if not on the system's PATH, it can be set in the options. For more information on ChromeDriver and how to obtain it refer to the [ChromeDriver website][].
- *  Firefox - requires geckodriver for versions ≥ 48, it can be set in the options. For more information on geckodriver and how to obtain it refer to the [geckodriver website][] (see footer note for caveat when using geckodriver).
- *  PhantomJS - requires PhantomJS binary, if not on the system's PATH, it can be set in the options. For more information on PhantomJS and how to obtain it refer to the [PhantomJS website][] (see footer note for caveat when using PhantomJS).
- *  Internet Explorer - requires IEDriverServer, if not on the system's PATH, it can be set in the options. For more information on IEDriverServer refer to the [IEDriverServer website][] (see footer note for caveat when using Internet Explorer).
+**Note:** ZAP add-ons can add additional browsers.
 
 **Firefox/geckodriver Note:** There's an issue ([Bug 1103196][]) that prevents HTTPS sites from being used in versions ≥ 48 and < 52.
 
 **PhantomJS Note:** There's an issue ([Issue \#11342][Issue _11342]) that prevents sites at localhost, 127.0.0.1 and ::1 from being proxied through ZAP. Until a fix is available is advised to not use it in those cases. Some add-ons might choose to show warning message when that happens. As workaround one could define, in the `hosts` file, a domain name mapping to the local address and use that domain name instead.
 
-**Internet Explorer Note:** Not all versions of Internet Explorer work out of the box, refer to the [IEDriverServer website][IEDriverServer website 1] for more details on how to configure them.
+**Internet Explorer Note:** Not all versions of Internet Explorer work out of the box, refer to the [IEDriverServer website][] for more details on how to configure them.
 
 ## See also ##
 
@@ -46,10 +80,6 @@ Some of the web browsers require extra configurations, done in [Options Selenium
 
 
 [Options Selenium screen]: HelpAddonsSeleniumOptions
-[ChromeDriver website]: https://sites.google.com/a/chromium.org/chromedriver/
-[geckodriver website]: https://github.com/mozilla/geckodriver
-[PhantomJS website]: http://phantomjs.org/
-[IEDriverServer website]: https://code.google.com/p/selenium/wiki/InternetExplorerDriver
 [Bug 1103196]: https://bugzilla.mozilla.org/show_bug.cgi?id=1103196
 [Issue _11342]: https://github.com/ariya/phantomjs/issues/11342
-[IEDriverServer website 1]: https://code.google.com/p/selenium/wiki/InternetExplorerDriver#Required_Configuration
+[IEDriverServer website]: https://code.google.com/p/selenium/wiki/InternetExplorerDriver#Required_Configuration

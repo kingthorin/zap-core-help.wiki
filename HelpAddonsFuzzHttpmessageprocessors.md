@@ -6,8 +6,9 @@ Built-in HTTP Message Processors include:
 
 ### Anti-CSRF Token Refresher ###
 
-Allows to refresh anti-CSRF tokens contained in the request. The anti-CSRF tokens must be properly detected by ZAP to be able to select and add this processor.
+Allows to refresh anti-CSRF tokens contained in the request. The anti-CSRF tokens must be properly detected by ZAP to be able to use this processor.
 For more information consult the help page "Getting Started" > "Features" > "Anti CSRF Tokens".
+**Note:** This processor is automatically added to the list of processors, if anti-CSRF tokens were detected.
 
 ### Fuzzer HTTP Processor (Script) ###
 
@@ -24,10 +25,12 @@ Allows to select the enabled Fuzzer HTTP Processor scripts. The scripts allow yo
 ### Payload Reflection Detector ###
 
 Indicates in the State column of results table if one of the injected payloads were found in the response, using "![reflected_icon.png][] Reflected".
+**Note:** This processor is automatically added to the list of processors.
 
 ### Request Content-Length Updater ###
 
 Updates (or adds, if not already present) the `Content-Length` request header with the length of the request body, for all request methods. No change is done if the size of the request body is zero and the header is not already present.
+**Note:** This processor is automatically added to the list of processors.
 
 ### Tag Creator ###
 

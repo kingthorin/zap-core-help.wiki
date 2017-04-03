@@ -9,7 +9,7 @@ The following types of generators are provided by default:
  *  File - select any local file for one off attacks
  *  File Fuzzers - select any combination of the fuzzing files registered with ZAP, eg via add-ons like fuzzdb
  *  Regex - generate attacks based on regex patterns
- *  Strings - raw strings, which can be entered manually ir pasted in
+ *  Strings - raw strings, which can be entered manually or pasted in
  *  Script - custom scripts that can generate any payloads required
 
 You can write custom payload generator scripts - these can supply any payloads that you need.

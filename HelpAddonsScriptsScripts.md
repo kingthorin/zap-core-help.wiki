@@ -20,6 +20,7 @@ Different types of scripts are supported:
  *  Active Rules - these run as part of the Active Scanner and can be individually enabled
  *  Passive Rules - these run as part of the Passive Scanner and can be individually enabled
  *  Proxy Rules - these run 'inline', can change every request and response and can be individually enabled. They can also trigger break points
+ *  HTTP Sender - scripts that run against every request/response sent/received by ZAP. This includes the proxied messages, messages sent during active scanner, fuzzer, ...
  *  Targeted Rules - scripts that invoked with a target URL and are only run when your start them manually
  *  Authentication - scripts that invoked when authentication is performed for a Context. To be used, they need to be selected when configuring the Script-Based Authentication Method for a Context.
  *  Script Input Vectors - scripts for defining exactly what ZAP should attack

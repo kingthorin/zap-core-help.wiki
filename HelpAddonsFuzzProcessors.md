@@ -19,7 +19,7 @@ Built in payload processors include:
  *  URL Decode
  *  URL Encode
 
-You can also custom payload processor scripts - these can perform any manipulation of the payload that you need.
+You can also write custom payload processor scripts - these can perform any manipulation of the payload that you need.
 
 Add-ons can also define additional Payload Processors.
 

@@ -86,12 +86,12 @@ A right click menu is provided (where relevant) in the edit dialogs to allow you
  <tbody>
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td>https://developer.mozilla.org/en-US/docs/zest</td> 
+   <td><a href="https://developer.mozilla.org/en-US/docs/zest" rel="nofollow">https://developer.mozilla.org/en-US/docs/zest</a></td> 
    <td>Zest overview</td>
   </tr> 
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td>https://github.com/mozilla/zest</td> 
+   <td><a href="https://github.com/mozilla/zest" rel="nofollow">https://github.com/mozilla/zest</a></td> 
    <td>The Zest github repository, including details of the language</td> 
   </tr> 
  </tbody>

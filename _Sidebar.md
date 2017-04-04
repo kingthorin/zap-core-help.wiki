@@ -124,6 +124,7 @@
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/book.png) [Getting Started Guide](HelpAddonsGettingStartedGettingStarted)
     * [Invoke Applications](HelpAddonsInvokeConcepts)
       * [Options](HelpAddonsInvokeOptions)
+    * ![](https://github.com/zaproxy/zap-core-help/wiki/images/chromium.png) [JxBrowser](HelpAddonsJxbrowserJxbrowser)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/onlineMenu.png) [Online Menu](HelpAddonsOnlineMenuOnlineMenu)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/pscan.png) [Passive Scan Rules](HelpAddonsPscanrulesPscanrules)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/plug.png) [Plug-n-Hack](HelpAddonsPlugnhackPlugnhack)

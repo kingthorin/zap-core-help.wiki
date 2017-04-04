@@ -23,8 +23,11 @@ Select the relevant message in the History tab - note that binary responses (suc
 ### Export All URLs to File... ###
 
 This allows you to save all of the URLs accessed to a text or HTML file.
-The URLs will be preceded by the HTTP method used.
 This can be used, amongst other things, to compare the URLs available to users with different roles or permissions on the same system.
+
+### Export Selected URLs to File... ###
+
+Based on the selection (including multi-select) in the Sites tree all URLs and child URLs of selected nodes are exported.
 
 ### Compare with another Session... ###
 

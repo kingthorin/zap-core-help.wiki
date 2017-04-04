@@ -6,6 +6,10 @@ The Options Connection screen allows you to configure the ZAP connection options
 
 This makes is easier to test slow applications.
 
+### Default User Agent ###
+
+The user agent that ZAP should use when creating HTTP messages (for example, spider messages or CONNECT requests to outgoing proxy).
+
 ### Single Cookie Request Header ###
 
 Controls whether the ZAP's managed cookies ([Enable Session Tracking (Cookie)][Enable Session Tracking _Cookie]) should be set on a single "Cookie" request header or multiple "Cookie" request headers, when sending an HTTP request to the server.
@@ -23,6 +27,10 @@ Defines for how long the successful DNS queries should be cached:
 **Note:** Changes are applied after a restart.
 
 The option can also be set using the `-config` command line argument with the key `connection.dnsTtlSuccessfulQueries`.
+
+### Security Protocols ###
+
+Allows to choose the SSL/TLS versions enabled for outgoing connections (for example, to servers). At least one version must be enabled, versions unsupported by the JRE will be unselected and disabled.
 
 ### Use Proxy chain ###
 

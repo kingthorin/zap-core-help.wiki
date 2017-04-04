@@ -71,7 +71,7 @@ This will open the URL of the selected node in your default browser.
 
 [active scan]: HelpStartConceptsAscan
 [equalizer.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/equalizer.png
-[Scan Policy Manager]: HelpUiTabsDialogsScanpolicymgr
+[Scan Policy Manager]: HelpUiDialogsScanpolicymgr
 [scan policies]: HelpStartConceptsScanpolicy
 [Active Scan dialog]: HelpUiDialogsAdvascan
 [system-monitor.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/system-monitor.png

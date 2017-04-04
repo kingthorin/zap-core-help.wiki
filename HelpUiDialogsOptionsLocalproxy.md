@@ -20,6 +20,10 @@ Allows the proxy to remove unsupported encodings from the "Accept-Encoding" requ
 This option should be always enabled unless when testing the encoding transformations.
 The messages encoded with unsupported encodings will not be correctly scanned (either by passive and active scanners).
 
+### Security Protocols ###
+
+Allows to choose the SSL/TLS versions enabled for incoming connections (for example, from browsers). At least one version must be enabled, versions unsupported by the JRE will be unselected and disabled.
+
 ## See also ##
 
 <table> 

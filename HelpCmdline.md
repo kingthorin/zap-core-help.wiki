@@ -51,7 +51,7 @@ ZAP supports the following command line options:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>-config &lt;kvpair&gt;</td>
-   <td>Overrides the specified key=value pair in the configuration file</td>
+   <td>Overrides the specified key=value pair in the configuration file. <code>-config</code> command line options are applied in the order they are specified.</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>

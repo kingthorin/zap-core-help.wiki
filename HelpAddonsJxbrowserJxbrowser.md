@@ -2,7 +2,7 @@
 
 JxBrowser is an embedded browser based on Chromium. It has no other external dependencies so you can be sure that it will work out of the box.
 You can launch as many instances as you like and they will all be automatically configured to proxy via ZAP.
-However you will need to trust the ZAP root CA certificate in order to access certain sites like www.google.com
+It also now accepts 'invalid' certificates by default, which includes the ZAP root certificate.
 
 You can still use any other browser to proxy via ZAP but you will need to manually configure those browsers to proxy via ZAP.
 

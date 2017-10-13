@@ -3,9 +3,9 @@
 The ZAP Script Add-on allows you to run scripts that can be embedded within ZAP and can access internal ZAP data structures.
 It supports any scripting language that supports JSR 223 (http://www.jcp.org/en/jsr/detail?id=223) , including:
 
- *  ECMAScript / Javascript (included by default)
+ *  ECMAScript / Javascript (using [Nashorn engine][], included by default)
  *  Zest https://developer.mozilla.org/en-US/docs/zest (included by default)
- *  Groovy http://groovy.codehaus.org/
+ *  Groovy http://groovy-lang.org/
  *  Python http://www.jython.org
  *  Ruby - http://jruby.org/
  *  and many more...
@@ -73,17 +73,23 @@ Note that these methods are only usable from scripting languages that provide ac
  <tbody>
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td>https://github.com/zaproxy/zaproxy/wiki/InternalDetails</td> 
+   <td><a href="https://github.com/zaproxy/zaproxy/wiki/InternalDetails" rel="nofollow">https://github.com/zaproxy/zaproxy/wiki/InternalDetails</a></td> 
    <td>ZAP internal objects</td>
   </tr> 
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td>https://github.com/zaproxy/zaproxy/wiki/JavaDocs</td> 
+   <td><a href="https://javadoc.io/doc/org.zaproxy/zap" rel="nofollow">https://javadoc.io/doc/org.zaproxy/zap</a></td> 
    <td>ZAP javadocs</td> 
+  </tr> 
+  <tr> 
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
+   <td><a href="https://wiki.openjdk.java.net/display/Nashorn/Rhino+Migration+Guide" rel="nofollow">https://wiki.openjdk.java.net/display/Nashorn/Rhino+Migration+Guide</a></td> 
+   <td>Rhino Migration Guide</td> 
   </tr> 
  </tbody>
 </table>
 
 
+[Nashorn engine]: https://docs.oracle.com/javase/8/docs/technotes/guides/scripting/nashorn/
 [The Scripts _tree_ tab]: HelpAddonsScriptsTree
 [Script Console tab]: HelpAddonsScriptsConsole

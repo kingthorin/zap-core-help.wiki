@@ -24,6 +24,7 @@ Different types of scripts are supported:
  *  Targeted Rules - scripts that invoked with a target URL and are only run when your start them manually
  *  Authentication - scripts that invoked when authentication is performed for a Context. To be used, they need to be selected when configuring the Script-Based Authentication Method for a Context.
  *  Script Input Vectors - scripts for defining exactly what ZAP should attack
+ *  Extenders - scripts which can add new functionality, including graphical elements and new API end points
 
 All scripts that are run automatically are initially 'disabled' - you must enable them via the [The Scripts 'tree' tab][The Scripts _tree_ tab] before they will run.
 If an error occurs when they run then they will be disabled.

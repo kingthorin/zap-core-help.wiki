@@ -16,7 +16,7 @@ This screen allows you to configure the [passive scanner][].
    <th>Config File</th> 
   </tr> 
   <tr> 
-   <td>Scan messages only in scope</td> 
+   <td>Only scan messages in scope</td> 
    <td>Sets whether or not the passive scan should be performed only on messages that are <a href="HelpStartConceptsScope" rel="nofollow">in scope</a>. </td> 
    <td align="center">Deselected</td> 
    <td>Key: <code>pscans.scanOnlyInScope</code><br />Values: <code>true</code> or <code>false</code></td> 

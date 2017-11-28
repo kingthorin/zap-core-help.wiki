@@ -24,9 +24,13 @@ This parameter limits the number of children that will be crawled at every node 
 This is useful for data driven applications that have large numbers of 'pages' that are in fact exactly the same code but containing different data, for example from a database.
 By default this is set to zero which means there are no limits applied to the number of child nodes crawled.
 
-### Domain Pattern ###
+### Maximum parse size ###
 
-The normal behavior of the spider is to only follow links to resources found on the same domain as the page where the scan started. However, this option allows you to define additional domains that are considered "in scope" during the crawling process. Pages on these domains are processed during the scan.
+Defines the maximum size, in bytes, that a response might have to be parsed. This allows the spider to skip big responses/files.
+
+### Domains Always in Scope ###
+
+Allows to manage the domains, string literals or regular expressions, that are in the spider's scope. The normal behavior of the spider is to only follow links to resources found on the same domain as the page where the scan started. However, this option allows you to define additional domains that are considered "in scope" during the crawling process. Pages on these domains are processed during the scan.
 
 ### Query parameters handling ###
 
@@ -39,6 +43,12 @@ When crawling, the Spider has an internal mechanism that marks which pages were 
 ### Send "Referer" header ###
 
 If the spider requests should be sent with the "Referer" header.
+
+### Accept Cookies ###
+
+If the spider scans should accept cookies while spidering. If enabled the Spider will properly handle any cookies received from the server and will send them back accordingly. If the option is disabled, the Spider will not send any cookies in its requests. For example, this might control whether or not the Spider uses the same session throughout a spidering scan.
+When accepting cookies the cookies are not shared between spider scans, each scan has its own cookie jar.
+This option has low priority, the Spider will respect other (global) options related to the HTTP state. This option is ignored if, for example, the option [Enable Session Tracking (Cookie)][Enable Session Tracking _Cookie] is enabled, when spidering as a [User][] or when a [HTTP Session][] is active.
 
 ### Process forms ###
 
@@ -84,3 +94,6 @@ This options defines whether the spider should try to detect OData-specific para
 
 
 [spider]: HelpStartConceptsSpider
+[Enable Session Tracking _Cookie]: HelpUiTlmenuEdit
+[User]: HelpStartConceptsUsers
+[HTTP Session]: HelpStartConceptsHttpsessions

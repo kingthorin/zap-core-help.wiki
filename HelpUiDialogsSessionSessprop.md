@@ -2,21 +2,21 @@
 
 This allows you to set the session properties and is made up of the following screens:
 
-### General screen ###
+### General ###
 
 This allows you to set the session name and description.
 
-### Exclude from proxy ###
+### Exclude from Proxy ###
 
-This allows you to manage the URLs which will be ignored by the proxy.
+This allows you to manage the URLs which will be ignored by the local proxies.
 
-### Exclude from scanner ###
+### Exclude from Scanner ###
 
 This allows you to manage the URLs which will be ignored by the scanner.
 
-### Exclude from spider ###
+### Exclude from Spider ###
 
-This allows you to manage the URLs which will be ignored by the spider.
+This allows you to manage the URLs which will be ignored by the spiders (standard and AJAX).
 
 ### Contexts ###
 

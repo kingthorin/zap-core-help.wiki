@@ -1,4 +1,4 @@
-# The Analysis menu #
+# The Analyse menu #
 
 This menu handles the scan policy.
 

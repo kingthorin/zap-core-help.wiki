@@ -1,6 +1,6 @@
 # Options Extensions screen #
 
-This screen allows you to enable/disable extensions that are available to ZAP.
+This screen allows you to enable/disable extensions that are available to ZAP, either core or added by [add-ons][].
 
 ### Enable/Disable Extensions ###
 
@@ -15,13 +15,6 @@ Core extensions are extensions that if disabled will impair ZAP's minimal functi
 ### Extensions' Dependencies ###
 
 Extensions may depend on other extensions to work. When one of those extensions (dependencies) is disabled it will make ZAP automatically disable all the extensions that depend on them. So it may happen that when disabling one extension other extensions (that depend on it) will also be disabled. Automatically disabled extensions will not be allowed to be enabled until all the dependencies are enabled.
-
-### Location of extensions available to ZAP ###
-
-To make an extension available to ZAP it must be in one the following locations:
-
- *  "plugin" directory located in the ZAP's folder;
- *  "plugin" directory located in the ZAP user's folder.
 
 *Note: You will need to restart ZAP for the changes to take effect.*
 
@@ -41,3 +34,6 @@ To make an extension available to ZAP it must be in one the following locations:
   </tr> 
  </tbody>
 </table>
+
+
+[add-ons]: HelpStartConceptsAddons

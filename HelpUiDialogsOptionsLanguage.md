@@ -9,6 +9,10 @@ A set of languages are built into ZAP, however more languages may be available a
 Check the ZAP download page for the latest language pack available.
 
 
+### Use system's locale for formatting ###
+
+If the formatting of numbers, dates, and times is done with the system's locale instead of the locale of the selected language.
+
 ### Language pack import ###
 
 Besides the selection of the language that is used for ZAP's display, the import tool enables you to import new language packs or language file updates. A language file pack will always have the extension *zaplang*. (E.g. language-pack-en\_GB.zaplang)

@@ -48,10 +48,6 @@ Note that these options are not used when starting ZAP via the Windows exe.
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="https://docs.oracle.com/javase/7/docs/technotes/tools/windows/java.html#CBBIJCHG" rel="nofollow">Java 7 options</a></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html#BABDJJFI" rel="nofollow">Java 8 options</a></td>
   </tr> 
  </tbody>

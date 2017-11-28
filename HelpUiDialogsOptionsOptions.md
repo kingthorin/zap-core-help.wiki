@@ -102,7 +102,7 @@ It include the following screens:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Local Proxy</a></td>
+   <td><a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Local Proxies</a></td>
    <td></td>
   </tr> 
   <tr>

@@ -42,7 +42,7 @@ They may be incomplete, contain significant issues or cause stability problems.
 
 ### Add-on directories ###
 
-ZAP will load all of the add-ons located in the release 'plugins' directory as well as any that have been downloaded and are in the local 'plugins' directory.
+ZAP will load all of the add-ons from the [default `plugin` directories][default _plugin_ directories].
 You can also add as many additional add-on directories as you need by adding them here.
 This can be very useful when running multiple ZAP instances on one machine, for example in a CI environment.
 You can then just download new or updated add-ons once and immediately share them between multiple instances.
@@ -70,3 +70,6 @@ ZAP will only move add-ons to a shared directory after they are completely downl
   </tr> 
  </tbody>
 </table>
+
+
+[default _plugin_ directories]: HelpStartConceptsAddons

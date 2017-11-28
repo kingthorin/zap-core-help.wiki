@@ -45,6 +45,7 @@ We have also added even more security headers to the API including a strong Cont
  *  Issue 2701 : Enhancement Request: Factory Reset
  *  Issue 2723 : Support POST requests for API actions
  *  Issue 2728 : Allow to remove spider parsers and filters
+ *  Issue 2742 : Allow for override/customization of Java's "networkaddress.cache.ttl" value
  *  Issue 2750 : Add a reasonably strong CSP to the API
  *  Issue 2773 : Use UTF-8 to read/write ZAP scripts
  *  Issue 2782 : Support the -configfile cmdline parameter

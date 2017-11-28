@@ -31,6 +31,7 @@ The option can also be set using the `-config` command line argument with the ke
 ### Security Protocols ###
 
 Allows to choose the SSL/TLS versions enabled for outgoing connections (for example, to servers). At least one version must be enabled, versions unsupported by the JRE will be unselected and disabled.
+The option SSLv2Hello must be selected in conjunction with at least one SSL/TLS version.
 
 ### Use Proxy chain ###
 

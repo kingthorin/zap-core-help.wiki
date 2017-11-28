@@ -61,7 +61,7 @@ ZAP provides the following features:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpStartConceptsIntercept" rel="nofollow">Intercepting Proxy</a></td>
+   <td><a href="HelpStartConceptsIntercept" rel="nofollow">Man-in-the-middle Proxy</a></td>
    <td></td>
   </tr> 
   <tr>

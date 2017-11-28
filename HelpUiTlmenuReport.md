@@ -2,13 +2,17 @@
 
 This menu handles the reports.
 
-### Generate HTML Report ... ###
+### Generate HTML Report... ###
 
 This generates a new HTML report containing the alerts raised.
 
-### Generate XML Report ... ###
+### Generate XML Report... ###
 
 This generates a new XML report containing the alerts raised.
+
+### Generate Markdown Report... ###
+
+This generates a new Markdown report containing the alerts raised.
 
 ### Export Messages to File... ###
 
@@ -28,6 +32,10 @@ This can be used, amongst other things, to compare the URLs available to users w
 ### Export Selected URLs to File... ###
 
 Based on the selection (including multi-select) in the Sites tree all URLs and child URLs of selected nodes are exported.
+
+### Export URLs for Context ###
+
+All URLs in the Sites tree that fall within the selected context are exported. This functionality is also available from the right-click menu when used on a Context node in the Sites tree panel.
 
 ### Compare with another Session... ###
 

@@ -7,10 +7,25 @@ This menu handles the display options.
 If selected then images will be displayed in the [History tab][].
 
 
-### Show tab ###
+### Show Tab ###
 
 This allows you to show any of the tabs available, including those you have hidden.
 
+### Show All Tabs ###
+
+This allows you to show all tabs.
+
+### Hide Unpinned Tabs ###
+
+This allows you to hide all tabs that are not pinned.
+
+### Pin All Visible Tabs ###
+
+This allows you to pin all visible tabs.
+
+### Unpin All Tabs ###
+
+This allows you unpin all tabs.
 
 Note that [add-ons][] can add additional menu items.
 

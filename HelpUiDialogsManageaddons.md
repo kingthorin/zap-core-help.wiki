@@ -17,6 +17,11 @@ You will need to 'Check for updates' before you can see the add-ons available.
 Hovering over an add-on will show you more information about it.
 You can install any of the add-ons listed - typically add-ons are dynamically added to the ZAP UI as soon as you install them.
 
+## Manual loading ##
+
+When working in a disconnected environment, you may want to manually download and install an add-on.
+All add-ons in the marketplace can be downloaded from the release page on [GitHub][]. Downloaded add-ons can be loaded to ZAP via the [File][] menu.
+
 ## Accessed via ##
 
 <table> 
@@ -48,3 +53,5 @@ You can install any of the add-ons listed - typically add-ons are dynamically ad
 
 
 [add-ons]: HelpStartConceptsAddons
+[GitHub]: https://github.com/zaproxy/zap-extensions/releases
+[File]: HelpUiTlmenuFile

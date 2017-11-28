@@ -8,7 +8,7 @@ If ZAP processes images.
 
 ### Show (local) CONNECT requests ###
 
-If the HTTP CONNECT requests received by the [Local Proxy][] should be persisted in the current [session][] and shown in the [History tab][]. The default is to not show those requests, they happen frequently (in preparation for TLS/SSL, WebSocket... connections) and, unless inspecting the behaviour of the client application, are not (usually) of much interest.
+If the HTTP CONNECT requests received by the [Local Proxies][] should be persisted in the current [session][] and shown in the [History tab][]. The default is to not show those requests, they happen frequently (in preparation for TLS/SSL, WebSocket... connections) and, unless inspecting the behaviour of the client application, are not (usually) of much interest.
 
 ### Display ###
 
@@ -96,13 +96,12 @@ This setting will only take effect when ZAP is restarted.
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html</td>
-   <td>For details of Java's SimpleDateFormat.</td>
+   <td> <a href="https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html" rel="nofollow">Details of Java's SimpleDateFormat</a></td>
   </tr> 
  </tbody>
 </table>
 
 
-[Local Proxy]: HelpUiDialogsOptionsLocalproxy
+[Local Proxies]: HelpUiDialogsOptionsLocalproxy
 [session]: HelpUiTlmenuFile
 [History tab]: HelpUiTabsHistory

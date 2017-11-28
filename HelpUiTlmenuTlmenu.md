@@ -22,8 +22,8 @@ By default the following top level menu items will be present:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> <a href="HelpUiTlmenuAnalysis" rel="nofollow">Analysis menu</a> </td>
-   <td> This handles spidering and automated scanning</td>
+   <td> <a href="HelpUiTlmenuAnalysis" rel="nofollow">Analyse menu</a> </td>
+   <td> This handles Scan Policies</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>

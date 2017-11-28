@@ -143,6 +143,11 @@ ZAP supports the following command line options:
    <td>-last_scan_report &lt;path&gt;</td>
    <td>Generate the 'Last Scan Report' into the specified path</td>
   </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-suppinfo</td>
+   <td>Outputs details relevant for support and troubleshooting (to the console/standard out). Such as: ZAP version, java version, installed add-ons and version, locale info, operating system, etc.</td>
+  </tr> 
  </tbody>
 </table>
 

@@ -4,11 +4,13 @@ The quickest way to get going with ZAP is to use the Quick Start add-on, which i
 This allows you to enter a URL which ZAP will first [spider][] and then [active scan][].
 For a more in depth test you should explore your application using your browser or automated regression tests while proxying through ZAP.
 
-At its heart ZAP is an [intercepting proxy][].
-You need to configure your browser to connect to the web application you wish to test through ZAP.
+At its heart ZAP is a [man-in-the-middle proxy][].
+To get the most out of ZAP you need to configure your browser or functional tests to connect to the web application you wish to test through ZAP.
 If required you can also configure ZAP to connect through another proxy - this is often necessary in a corporate environment.
 
 
+You can quickly and easily launch browsers that are pre-configured to proxy through ZAP via the Quick Start tab. This can launch any of the most common browsers that you have installed with new profiles.
+If you would like to use any of your browsers with an existing profile, for example with other browser add-ons installed, then you will need to manually configure your browser to proxy via ZAP.
 If you know how to set up proxies in your web browser then go ahead and give it a go!
 If you are unsure then have a look at the [Configuring proxies][] section.
 
@@ -52,7 +54,7 @@ The next thing to do is to start a [basic penetration test][].
 
 [spider]: HelpStartConceptsSpider
 [active scan]: HelpStartConceptsAscan
-[intercepting proxy]: HelpStartConceptsIntercept
+[man-in-the-middle proxy]: HelpStartConceptsIntercept
 [Configuring proxies]: HelpStartProxies
 [Sites]: HelpUiTabsSites
 [History]: HelpUiTabsHistory

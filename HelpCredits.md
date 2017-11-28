@@ -9,7 +9,7 @@ For more details of code contributions see: https://www.openhub.net/p/zaproxy/co
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Simon Bennetts (@psiinon) - Mozilla</td>
+   <td>Simon Bennetts (<a href="https://twitter.com/psiinon" rel="nofollow">@psiinon</a>) - Mozilla</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -48,6 +48,10 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Jean Abed</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Amro Alolaqi</td>
   </tr> 
   <tr>
@@ -56,7 +60,7 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Matt Austin (@mattaustin)</td>
+   <td>Matt Austin (<a href="https://twitter.com/mattaustin" rel="nofollow">@mattaustin</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -65,6 +69,10 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Mennouchi Islam Azeddine</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Florent Baillais (<a href="https://twitter.com/flocurity" rel="nofollow">@flocurity</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -80,7 +88,7 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Artemy Bogdanov (@Abr1k0s)</td>
+   <td>Artemy Bogdanov (<a href="https://twitter.com/Abr1k0s" rel="nofollow">@Abr1k0s</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -88,11 +96,19 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Rodrigo Bonif&aacute;cio</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Rauf Butt</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Kim Carter (@binarymist)</td>
+   <td>Ailton Caetano</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Kim Carter (<a href="https://twitter.com/binarymist" rel="nofollow">@binarymist</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -100,7 +116,19 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Jonathan Claudius (<a href="https://twitter.com/claudijd" rel="nofollow">@claudijd</a>)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Adrian Clay</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Johanna Curiel</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Anamika Das (<a href="https://twitter.com/AnamikaD" rel="nofollow">@AnamikaD</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -140,15 +168,19 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Omer Levi Hevroni</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Stevie Holdway</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Daiki Ichinose (@mahoyaya)</td>
+   <td>Daiki Ichinose (<a href="https://twitter.com/mahoyaya" rel="nofollow">@mahoyaya</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>James Kettle (Burp Suite)</td>
+   <td>Jon (<a href="https://twitter.com/flibustier" rel="nofollow">@flibustier</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -160,7 +192,11 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>David Keeler (@mozkeeler)</td>
+   <td>David Keeler (<a href="https://twitter.com/mozkeeler" rel="nofollow">@mozkeeler</a>)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>James Kettle (Burp Suite)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -180,6 +216,10 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Juha Kivek&auml;s (<a href="https://twitter.com/juhakivekas" rel="nofollow">@juhakivekas</a>)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Dennis Kniep</td>
   </tr> 
   <tr>
@@ -193,6 +233,10 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Gwilym Lewis – Appsecco</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Sajeeb Lohani (sml555) - Bulletproof ZDS</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -232,6 +276,14 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Liang Mingqiang (<a href="https://twitter.com/mqliang" rel="nofollow">@mqliang</a>)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Vladimir Molotkov (BrandMaker GmbH)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>rnehra01 (Ravinder Nehra)</td>
   </tr> 
   <tr>
@@ -248,11 +300,19 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Adrien PAILHES</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Anthon Pang</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Alan Parkinson</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>David Petrasovic</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -268,7 +328,7 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Zakaria Rachid (@zackhimself)</td>
+   <td>Zakaria Rachid (<a href="https://twitter.com/zackhimself" rel="nofollow">@zackhimself</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -280,7 +340,7 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Vahid Rafiei (@vahid_r)</td>
+   <td>Vahid Rafiei (<a href="https://twitter.com/vahid_r" rel="nofollow">@vahid_r</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -292,7 +352,15 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Dominic Scheirlinck (<a href="https://twitter.com/dominics" rel="nofollow">@dominics</a>)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Peter Schuler</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Rafał Ścipień</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -312,7 +380,7 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Benjamin Slack of http://www.nimajneb.com/</td>
+   <td>Benjamin Slack of <a href="http://www.nimajneb.com/" rel="nofollow">http://www.nimajneb.com/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -324,7 +392,7 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>David Sopas (@dsopas)</td>
+   <td>David Sopas (<a href="https://twitter.com/dsopas" rel="nofollow">@dsopas</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -332,11 +400,15 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td>Sunny (darkowlzz) indiasuny000@gmail.com</td>
+   <td>Sunny (darkowlzz) <a rel="nofollow">indiasuny000@gmail.com</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Ken Treimann, Cyber Ninja</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Milic Vuletic</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -349,6 +421,10 @@ People who have made contributions to ZAP over the years, in alphabetical order:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Dave Wichers - Aspect Security</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Alexander Zapasnik</td>
   </tr> 
  </tbody>
 </table>
@@ -374,7 +450,7 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Brazilian Portuguese</td>
-   <td>Nichols Jasper, Paulo Brito, M&aacute;rio Areias - @MarioAreias</td>
+   <td>Nichols Jasper, Paulo Brito, M&aacute;rio Areias - <a href="https://twitter.com/MarioAreias" rel="nofollow">@MarioAreias</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -399,17 +475,17 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>French</td>
-   <td>Patrick M.J. Roth: @PMJRoth, Thomas Piart, Azzeddine Ramrami, Cosmin Stefan, Franck Arnulfo, Sebastien Gioria, Jonas Freiburghaus</td>
+   <td>Patrick M.J. Roth: <a href="https://twitter.com/PMJRoth" rel="nofollow">@PMJRoth</a>, Thomas Piart, Azzeddine Ramrami, Cosmin Stefan, Franck Arnulfo, Sebastien Gioria, Jonas Freiburghaus</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>German</td>
-   <td>Axel Neumann - Compass Security AG, Cosmin Stefan, Robert Koch, TheStone, Thomas Sch&ouml;fbeck</td>
+   <td>Axel Neumann - Compass Security AG, Cosmin Stefan, Robert Koch, TheStone, Thomas Sch&ouml;fbeck, Kevin Lapagna</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Greek</td>
-   <td>iassael, mavroudisv@gmail.com</td>
+   <td>iassael, <a rel="nofollow">mavroudisv@gmail.com</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -429,12 +505,12 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Italian</td>
-   <td>Fabio Baroni @Fabiothebest89, Michele Pedrazzoli</td>
+   <td>Fabio Baroni <a href="https://twitter.com/Fabiothebest89" rel="nofollow">@Fabiothebest89</a>, Michele Pedrazzoli</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Japanese</td>
-   <td>Ichiro, Sen UENO, Tetsuji KOYAMA, Motoshige AYAKI, Tsuyufumi WATANABE, @nightyknite, nilfigo, Yuho Kameda, Daiki Ichinose (@mahoyaya)</td>
+   <td>Ichiro, Sen UENO, Tetsuji KOYAMA, Motoshige AYAKI, Tsuyufumi WATANABE, <a href="https://twitter.com/nightyknite" rel="nofollow">@nightyknite</a>, nilfigo, Yuho Kameda, Daiki Ichinose (<a href="https://twitter.com/mahoyaya" rel="nofollow">@mahoyaya</a>)</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -444,17 +520,17 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Polish</td>
-   <td>Lukasz, Patryk Orwat, Adam Ziaja - https://adamziaja.com, Michał Kapica</td>
+   <td>Lukasz, Patryk Orwat, Adam Ziaja - <a href="https://adamziaja.com" rel="nofollow">https://adamziaja.com</a>, Michał Kapica</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Spanish</td>
-   <td>Team Iniqua - http://www.iniqua.com, Guifre Ruiz Utges, Leandro Ferrari - Talsoft SRL, Gaspar Modelo Howard, Felipe Zipitria, Fran J. Gomez @ffranz, Alejandro J. Saiz @ocixela, Mauro Gioino, Fernando Raviola, Gerardo Canedo, Jose Bustamante Romero -joseht8@gmai.com, Carmelo Zubeldia</td>
+   <td>Team Iniqua - <a href="http://www.iniqua.com" rel="nofollow">http://www.iniqua.com</a>, Guifre Ruiz Utges, Leandro Ferrari - Talsoft SRL, Gaspar Modelo Howard, Felipe Zipitria, Fran J. Gomez <a href="https://twitter.com/ffranz" rel="nofollow">@ffranz</a>, Alejandro J. Saiz <a href="https://twitter.com/ocixela" rel="nofollow">@ocixela</a>, Mauro Gioino, Fernando Raviola, Gerardo Canedo, Jose Bustamante Romero - <a rel="nofollow">joseht8@gmail.com</a>, Carmelo Zubeldia</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Turkish</td>
-   <td>Ender &Ccedil;ulha - enderculha@gmail.com</td>
+   <td>Ender &Ccedil;ulha - <a rel="nofollow">enderculha@gmail.com</a></td>
   </tr> 
  </tbody>
 </table>
@@ -466,67 +542,72 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Andiparos</td>
-   <td> https://code.google.com/archive/p/andiparos</td>
+   <td> <a href="https://code.google.com/archive/p/andiparos" rel="nofollow">https://code.google.com/archive/p/andiparos</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Apache Commons</td>
-   <td> https://commons.apache.org/</td>
+   <td> <a href="https://commons.apache.org/" rel="nofollow">https://commons.apache.org/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> BeanShell</td>
-   <td> http://www.beanshell.org/</td>
+   <td> <a href="http://www.beanshell.org/" rel="nofollow">http://www.beanshell.org/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> fuzzdb</td>
-   <td> https://github.com/fuzzdb-project/fuzzdb</td>
+   <td> <a href="https://github.com/fuzzdb-project/fuzzdb" rel="nofollow">https://github.com/fuzzdb-project/fuzzdb</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> HSQLDB</td>
-   <td> http://hsqldb.org/</td>
+   <td> <a href="http://hsqldb.org/" rel="nofollow">http://hsqldb.org/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> JavaHelp</td>
-   <td> http://java.sun.com/javase/technologies/desktop/javahelp/</td>
+   <td> <a href="http://java.sun.com/javase/technologies/desktop/javahelp/" rel="nofollow">http://java.sun.com/javase/technologies/desktop/javahelp/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> OWASP DirBuster</td>
-   <td> https://www.owasp.org/index.php/Category:OWASP_DirBuster_Project</td>
+   <td> <a href="https://www.owasp.org/index.php/Category:OWASP_DirBuster_Project" rel="nofollow">https://www.owasp.org/index.php/Category:OWASP_DirBuster_Project</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> OWASP JBroFuzz</td>
-   <td> https://www.owasp.org/index.php/JBroFuzz/</td>
+   <td> <a href="https://www.owasp.org/index.php/JBroFuzz/" rel="nofollow">https://www.owasp.org/index.php/JBroFuzz/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Diagona and Fugue Icons</td>
-   <td> Some icons are copyright (c) Yusuke Kamiyamane http://p.yusukekamiyamane.com All rights reserved.</td>
+   <td> Some icons are copyright (c) Yusuke Kamiyamane <a href="http://p.yusukekamiyamane.com" rel="nofollow">http://p.yusukekamiyamane.com</a> All rights reserved.</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Crawljax</td>
-   <td> https://www.crawljax.com</td>
+   <td> <a href="https://www.crawljax.com" rel="nofollow">https://www.crawljax.com</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> RSyntaxTextArea</td>
-   <td> https://bobbylight.github.io/RSyntaxTextArea/</td>
+   <td> <a href="https://bobbylight.github.io/RSyntaxTextArea/" rel="nofollow">https://bobbylight.github.io/RSyntaxTextArea/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> SwingX</td>
-   <td> https://swingx.java.net/</td>
+   <td> <a href="https://swingx.java.net/" rel="nofollow">https://swingx.java.net/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> HarLib</td>
-   <td> http://www.frogthinker.org/projects/harlib</td>
+   <td> <a href="http://www.frogthinker.org/projects/harlib" rel="nofollow">http://www.frogthinker.org/projects/harlib</a></td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> Quicksand font</td>
+   <td> <a href="https://fonts.google.com/specimen/Quicksand" rel="nofollow">https://fonts.google.com/specimen/Quicksand</a></td>
   </tr> 
  </tbody>
 </table>
@@ -538,12 +619,12 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> WASC Threat Classification v2.0</td>
-   <td>http://projects.webappsec.org/Threat-Classification used for alert titles and descriptions</td>
+   <td><a href="http://projects.webappsec.org/Threat-Classification" rel="nofollow">http://projects.webappsec.org/Threat-Classification</a> used for alert titles and descriptions</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Common Weakness Enumeration</td>
-   <td>https://cwe.mitre.org/data/index.html used for alert solutions</td>
+   <td><a href="https://cwe.mitre.org/data/index.html" rel="nofollow">https://cwe.mitre.org/data/index.html</a> used for alert solutions</td>
   </tr> 
  </tbody>
 </table>
@@ -555,7 +636,7 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Chinotec Technologies Company</td>
-   <td> http://www.parosproxy.org</td>
+   <td> <a href="http://www.parosproxy.org" rel="nofollow">http://www.parosproxy.org</a></td>
   </tr> 
  </tbody>
 </table>
@@ -567,12 +648,12 @@ ZAP localization is organized via https://crowdin.net/project/owasp-zap
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Casaba</td>
-   <td> https://www.casaba.com/</td>
+   <td> <a href="https://www.casaba.com/" rel="nofollow">https://www.casaba.com/</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> Watcher</td>
-   <td> https://websecuritytool.codeplex.com/</td>
+   <td> <a href="https://websecuritytool.codeplex.com/" rel="nofollow">https://websecuritytool.codeplex.com/</a></td>
   </tr> 
  </tbody>
 </table>

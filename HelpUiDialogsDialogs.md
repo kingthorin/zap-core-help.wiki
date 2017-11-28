@@ -26,11 +26,6 @@ The UI includes the following dialogs or popups:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpUiDialogsBeanshell" rel="nofollow">BeanShell Console</a></td>
-   <td></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpUiDialogsEnc_dec" rel="nofollow">Encode / Decode / Hash</a></td>
    <td></td>
   </tr> 

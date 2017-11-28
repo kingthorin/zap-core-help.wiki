@@ -60,6 +60,7 @@ Please be aware that the Plugin ID for the External Redirect scanner has changed
  *  Issue 883 : Support multiple scans in the API
  *  Issue 949 : Spider (site) does not follow hyperlinks in JSON documents
  *  Issue 959 : add-on updater might ignore outbound proxy changes
+ *  Issue 984 : Enhance ascan API to allow method to be specified
  *  Issue 990 : Allow to delete alerts through the API
  *  Issue 1151 : Active Scan in Scope finishes before scanning all messages in scope if multiple domains available
  *  Issue 1154 : Tool tip text "Show tab names and tab icons" IdealFirstBug

@@ -32,6 +32,13 @@ Add-ons are assigned a status which may be one of:
  </tbody>
 </table>
 
+### Location of add-ons available to ZAP ###
+
+To make an add-on available to ZAP it must be in one of the following locations:
+
+ *  `plugin` directory located in the ZAP's installation folder;
+ *  `plugin` directory located in the ZAP's user folder.
+
 ## See also ##
 
 <table> 

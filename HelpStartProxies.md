@@ -1,7 +1,7 @@
 # Configuring Proxies #
 
 You will need to configure your browser to use ZAP as a proxy.
-By default ZAP uses an Address of 'localhost' and a Port of '8080', but these can be changed via the [Options Local Proxy screen][]. Instructions for the latest versions of the most commonly used browsers:
+By default ZAP uses an Address of 'localhost' and a Port of '8080', but these can be changed via the [Options Local Proxies screen][]. Instructions for the latest versions of the most commonly used browsers:
 
 ### Chrome (on Windows) ###
 
@@ -35,7 +35,7 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
  </tbody>
 </table>
 
-### Firefox ###
+### Firefox (on Windows) ###
 
 <table> 
  <tbody>
@@ -72,12 +72,12 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> 'HTTP Proxy:' field the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> 'HTTP Proxy:' field the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> 'Port' field to the right of the 'HTTP Proxy' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> 'Port' field to the right of the 'HTTP Proxy' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -88,6 +88,28 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Press the</td>
    <td> Options 'OK' button</td>
+  </tr> 
+ </tbody>
+</table>
+
+### Firefox (on Linux) ###
+
+<table> 
+ <tbody>
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Select the</td>
+   <td>'Edit' menu</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Select the</td>
+   <td>'Preferences' menu item</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>Follow the</td>
+   <td>instructions above from the 'Advanced' button</td>
   </tr> 
  </tbody>
 </table>
@@ -193,12 +215,12 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> field to the right of 'HTTP' the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> field to the right of 'HTTP' the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> HTTP 'Port' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> HTTP 'Port' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -294,12 +316,12 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> 'Address:' field the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> 'Address:' field the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> 'Port' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> 'Port' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -326,12 +348,12 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> 'Address:' field the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> 'Address:' field the 'Address' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>Enter in the</td>
-   <td> 'Port' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxy screen</a></td>
+   <td> 'Port' field the 'Port' you configured in the <a href="HelpUiDialogsOptionsLocalproxy" rel="nofollow">Options Local Proxies screen</a></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -364,4 +386,4 @@ By default ZAP uses an Address of 'localhost' and a Port of '8080', but these ca
 </table>
 
 
-[Options Local Proxy screen]: HelpUiDialogsOptionsLocalproxy
+[Options Local Proxies screen]: HelpUiDialogsOptionsLocalproxy

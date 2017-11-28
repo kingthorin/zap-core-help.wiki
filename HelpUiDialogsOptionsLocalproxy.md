@@ -1,7 +1,19 @@
-# Options Local Proxy screen #
+# Options Local Proxies screen #
 
-The Options Connection screen allows you to configure the address and port on which ZAP accepts incoming connections.
-It is this address and port that you must configure your browser to use as a proxy.
+The Options Connection screen allows you to configure the addresses and ports on which ZAP accepts incoming connections.
+
+
+## Local Proxy ##
+
+By default ZAP will listen on one local address and port, and these are the address and port that you must configure your browser to use as a proxy.
+
+### Address ###
+
+The local address which ZAP will use. All of the available addresses are automatically identified.
+
+### Port ###
+
+The port on which ZAP will listen.
 
 ### Behind NAT ###
 
@@ -23,6 +35,13 @@ The messages encoded with unsupported encodings will not be correctly scanned (e
 ### Security Protocols ###
 
 Allows to choose the SSL/TLS versions enabled for incoming connections (for example, from browsers). At least one version must be enabled, versions unsupported by the JRE will be unselected and disabled.
+The option SSLv2Hello must be selected in conjunction with at least one SSL/TLS version.
+The security options apply to both the main and all of the additional proxies.
+
+## Additional Proxies ##
+
+You can add as many additional addresses and ports for ZAP to listen on as you like.
+This can be useful when testing mobile applications - you can proxy the mobile application via a Wi-Fi interface at the same time as using the backend site directly using a browser proxying through ZAP emulating a mobile user agent.
 
 ## See also ##
 

@@ -22,6 +22,8 @@ For each URI found you can see:
  *  URI - the resource found
  *  Flags - any information about the URI (e.g. if it's a seed or why was it not processed)
 
+For each spider message, shown under the Messages tab, you can see details of the request sent and response received, moreover it's indicated, in the column `Processed`, whether or not the message was processed (that is, the response was successfully received and parsed).
+
 ## See also ##
 
 <table> 

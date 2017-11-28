@@ -6,6 +6,10 @@ This menu handles the tools and general options.
 
 This displays the [Filter dialog][].
 
+### Browse API ###
+
+Opens the [ZAP API][] in the system's default browser.
+
 ### Encode/Decode/Hash... ###
 
 This displays the [Encode/Decode/Hash dialog][Encode_Decode_Hash dialog].
@@ -13,10 +17,6 @@ This displays the [Encode/Decode/Hash dialog][Encode_Decode_Hash dialog].
 ### Manual Request Editor.... ###
 
 This displays the [Manual Request Editor dialog][].
-
-### BeanShell Console ###
-
-This displays the [BeanShell Console dialog][].
 
 ### Options.... ###
 
@@ -43,8 +43,8 @@ Note that [add-ons][] can add additional menu items.
 
 
 [Filter dialog]: HelpUiDialogsFilter
+[ZAP API]: HelpStartConceptsApi
 [Encode_Decode_Hash dialog]: HelpUiDialogsEnc_dec
 [Manual Request Editor dialog]: HelpUiDialogsMan_req
-[BeanShell Console dialog]: HelpUiDialogsBeanshell
 [Options dialog]: HelpUiDialogsOptionsOptions
 [add-ons]: HelpStartConceptsAddons

@@ -74,7 +74,7 @@ If the value starts with a '+' then it is appended to the existing information.
 If it starts with a '-' then it is prepended to the existing information.
 If it does not start with a '+' or '-' then it replaces the existing information.
 
-The alert override configuration file can be specified via the [Options Alert screen][] or using the [command line][] option:
+The alert override configuration file can be specified via the [API][], [Options Alert screen][] or using the [command line][] option:
 
 ``````````
 -config alert.overridesFilename=<filename>
@@ -104,5 +104,6 @@ The alert override configuration file can be specified via the [Options Alert sc
 [History tab]: HelpUiTabsHistory
 [Alerts tab]: HelpUiTabsAlerts
 [footer]: HelpUiFooter
+[API]: HelpStartConceptsApi
 [Options Alert screen]: HelpUiDialogsOptionsAlert
 [command line]: HelpCmdline

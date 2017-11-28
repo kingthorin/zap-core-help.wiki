@@ -79,8 +79,8 @@ Firefox is using it's own certificate store. Thats why you have to import it twi
 1.  Go to Preferences
 2.  Tab Advanced
 3.  Tab Cryptography/Certificates
-4.  Click View certificates
-5.  Click tab Trusted root certificates
+4.  Click View Certificates
+5.  Click Authorities tab
 6.  Click Import and choose the saved owasp\_zap\_root\_ca.cer file
 7.  In the wizard choose to trust this certificate to identify web sites (check on the boxes)
 8.  Finalize the wizard

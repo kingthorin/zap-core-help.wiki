@@ -8,10 +8,10 @@ Scanning all of the elements supported will take longer, but not scanning some e
 
 The request elements that the active scanner will target:
 
-#### URL Query String ####
+#### URL Query String & Data Driven Nodes ####
 
 Key value pairs in the request URL query, ie after the `?`.
-If there are no query parameters then an arbitrary one will be tested.
+If there are no query parameters then an arbitrary one will be tested. If [Data Driven Nodes][] are defined within a Context they will be tested.
 
 #### POST Data ####
 
@@ -98,3 +98,4 @@ This screen also allows you to configure the parameters which will be ignored by
 
 
 [active scan]: HelpStartConceptsAscan
+[Data Driven Nodes]: HelpStartConceptsDdc

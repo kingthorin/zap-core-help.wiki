@@ -26,10 +26,18 @@ This saves a snapshot of a session that has already been persisted.
 It will suggest the same filename as the persisted session with a date-time string appended to it, and allow the user to set whatever name they choose.
 
 
-### Properties... ###
+### Session Properties... ###
 
 This displays the [Session Properties][] dialog.
 This allows you to set the session name and description.
+
+### Import Context... ###
+
+Allows to import a [Context][].
+
+### Export Context... ###
+
+Allows to export a Context.
 
 ### Load Add-on file... ###
 
@@ -37,7 +45,7 @@ Load a local [add-on][] file.
 Add-ons are typically installed from via the [Manage Add-ons][] dialog, but this option can be useful if you have downloaded an add-on manually or are testing one you have developed yourself.
 Add-ons remain installed until you manually uninstall them.
 
-### Exit and delete session... ###
+### Exit and Delete Session... ###
 
 This will exit ZAP and delete the session, even if you have previously persisted it.
 The session will no longer be accessible when you restart ZAP, although any snapshots you took will still be available.
@@ -69,5 +77,6 @@ Note that [add-ons][add-on] can add additional menu items.
 
 
 [Session Properties]: HelpUiDialogsSessionSessprop
+[Context]: HelpStartConceptsContexts
 [add-on]: HelpStartConceptsAddons
 [Manage Add-ons]: HelpUiDialogsManageaddons

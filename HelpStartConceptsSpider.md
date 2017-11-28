@@ -37,7 +37,7 @@ Currently, the Spider does not process this type of resources.
 
  *  When checking if an URL was already visited, the behaviour regarding how parameters are handled can be configured on the Spider Options screen.
  *  When checking if an URL was already visited, there are a few common parameters which are ignored: jsessionid, phpsessid, aspsessionid, utm\_\*
- *  The Spider's behaviour regarding cookies is defined by the option present in the *Edit -> Enable Session Tracking* option. If that option is enabled, the Spider will properly handle any cookies received from the server and will send them back accordingly. If the option is disabled, the Spider will not send any cookies in its requests.
+ *  The Spider's behaviour regarding cookies depends on how the spider is started and which options are enabled. For more details refer to the Spider Options screen.
 
 The spider is configured using the [Spider Options screen][Options Spider screen].
 

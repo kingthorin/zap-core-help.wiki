@@ -35,10 +35,6 @@ The relevant message will be selected in the Search tab and the string will be d
 This selects the previous occurrence of the last string searched for.
 The relevant message will be selected in the Search tab and the string will be displayed and highlighted in the [Request][] or [Response][] tab as appropriate.
 
-### Encode/Decode/Hash... ###
-
-This displays the [Encode/Decode/Hash dialog][Encode_Decode_Hash dialog].
-
 Note that [add-ons][] can add additional menu items.
 
 ## See also ##
@@ -65,5 +61,4 @@ Note that [add-ons][] can add additional menu items.
 [Search tab]: HelpUiTabsSearch
 [Request]: HelpUiTabsRequest
 [Response]: HelpUiTabsResponse
-[Encode_Decode_Hash dialog]: HelpUiDialogsEnc_dec
 [add-ons]: HelpStartConceptsAddons

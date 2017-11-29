@@ -145,7 +145,7 @@
       * [Session Properties](HelpAddonsWebsocketSessionProperties)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/fruit-orange.png) [Zest](HelpAddonsZestZest)
   * [Releases](HelpReleasesReleases)
-    * [2.6.0](HelpReleases2_7_0)
+    * [2.7.0](HelpReleases2_7_0)
     * [2.6.0](HelpReleases2_6_0)
     * [2.5.0](HelpReleases2_5_0)
     * [2.4.3](HelpReleases2_4_3)

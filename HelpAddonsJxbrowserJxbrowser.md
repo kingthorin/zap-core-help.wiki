@@ -21,3 +21,7 @@ However if you change the ZAP source code and call the JxBrowser API from one of
 It is also worth noting that while JxBrowser does not ‘phone home’ the internal Chromium functionality may call 3rd party services (spell checking, geolocation, etc) in a similar way to other browsers.
 
 Many thanks to TeamDev for generously granting us a permanent free license to allow us to redistribute JxBrowser with ZAP.
+
+### System Requirements ###
+
+For details of which systems are supported please see the JxBrowser website: https://jxbrowser.support.teamdev.com/support/solutions/articles/9000013733-system-requirements.

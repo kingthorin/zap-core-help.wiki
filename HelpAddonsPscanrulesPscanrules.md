@@ -42,13 +42,9 @@ At LOW threshold all text responses are considered including errors and redirect
 
 For content served via HTTPS analyse all the src attributes in the response looking for those sourced via plain HTTP.
 
-## Password Autocomplete ##
-
-Looks for "password" type input fields and checks for the setting "autocomplete=off".
-
 ## Private Address Disclosure ##
 
-Checks response content for inclusion of RFC 1918 IPv4 addresses. A malicious user might leverage knowledge of internal addressing to perform social engineering attacks or other exploits.
+Checks the response content for inclusion of RFC 1918 IPv4 addresses as well as Amazon EC2 private hostnames (for example, ip-10-0-56-78). This information can give an attacker useful information about the IP address scheme of the internal network, and might be helpful for further attacks targeting internal systems.
 
 ## Session Id in URL Rewrite ##
 
@@ -59,7 +55,7 @@ This scanner checks for the existence of session token type parameters being rew
 This scanner check for the Anti-MIME-Sniffing header X-Content-Type-Options and ensures it is set to 'nosniff'.
 At MEDIUM and HIGH thresholds this scanner does not alert on client or server error responses or redirects.
 At LOW threshold it will alert on all responses including errors and redirects.
-thresholds it alerts on all response types if the header is missing or set to something other than 'nosniff'.
+
 
 ## X-Frame-Options Header Scanner ##
 

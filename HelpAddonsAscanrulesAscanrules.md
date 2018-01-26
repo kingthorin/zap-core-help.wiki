@@ -13,6 +13,7 @@ This rule submits PHP and ASP attack strings as values for URL parameters in a r
 ## Command Injection ##
 
 This rule submits \*NIX and Windows OS commands as URL parameter values to determine whether or not the web application is passing unchecked user input directly to the underlying OS. The injection strings consist of meta-characters that may be interpreted by the OS as join commands along with a payload that should generate output in the response if the application is vulnerable. If the content of a response body matches the payload, the scanner raises an alert and returns immediately. In the event that none of the error-based matching attempts return output in the response, the scanner will attempt a blind injection attack by submitting sleep instructions as the payload and comparing the elapsed time between sending the request and receiving the response against a heuristic time-delay lower limit. If the elapsed time is greater than this limit, an alert is raised with medium confidence and the scanner returns immediately.
+Post 2.5.0 you can change the length of time used for the blind injection attack by changing the `rules.common.sleep` parameter via the Options 'Rule configuration' panel.
 
 ## Client Browser Cache ##
 
@@ -22,6 +23,9 @@ This rule checks the headers of secure pages and reports an alert if they allow 
 
 This rule starts by submitting a 'safe' value and analyzing all of the locations in which this value occurs in the response (if any).
 It then performs a series of attacks specifically targeted at the location in which each of the instances occurs, including tag attributes, URL attributes, attributes in tags which support src attributes, html comments etc.
+Note:
+This rule only scans HTTP PUT requests at LOW threshold.
+If an XSS injection is located in a JSON response a LOW risk and LOW confidence alert is raised.
 
 ## Cross Site Scripting (persistent) ##
 

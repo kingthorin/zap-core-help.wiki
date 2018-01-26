@@ -130,6 +130,7 @@
       * [Clients tab](HelpAddonsPlugnhackClientstab)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/147.png) [Quick Start](HelpAddonsQuickstartQuickstart)
       * [Command Line](HelpAddonsQuickstartCmdline)
+      * [Launch Options](HelpAddonsQuickstartLaunchoptions)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/043.png) [Reveal](HelpAddonsRevealConcepts)
     * ![](https://github.com/zaproxy/zap-core-help/wiki/images/059.png) [Scripts](HelpAddonsScriptsScripts)
       * [Console](HelpAddonsScriptsConsole)

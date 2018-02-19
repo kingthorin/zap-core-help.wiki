@@ -50,6 +50,16 @@ The following tags may be used to pass parameters:
    <td>%postdata%</td> 
    <td>the POST data sent, if any, with any newlines replaced with &quot;\n&quot;</td> 
   </tr> 
+  <tr> 
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
+   <td>%msgid%</td> 
+   <td>the HTTP message id to fetch data from the API (/JSON/core/view/message/?id=$msgid), does not alway exist, will return -1 if no message id </td> 
+  </tr> 
+  <tr> 
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
+   <td>%header-{{ header }}%</td> 
+   <td>the request header by name (if any), e.g. <code>%header-user-agent%</code> would return the value of the User-Agent header</td> 
+  </tr> 
  </tbody>
 </table>
 

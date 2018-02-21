@@ -30,6 +30,11 @@ If this option is disabled no *PING* or *PONG* message is caught when you:
 
 This setting does not affect breakpoints that are set explicitly on *PING* or *PONG* messages. You can view such explicit breakpoints in the *Breakpoints tab*.
 
+### Remove `Sec-WebSocket-Extensions` header ###
+
+Allows to remove the HTTP header `Sec-WebSocket-Extensions` from handshake messages, so no transformations are done to the WebSocket messages sent/received.
+This option should always be enabled unless the client or the server under test requires them. The WebSocket messages might not be correctly processed by ZAP when extensions are used.
+
 
 [105.png]: https://github.com/zaproxy/zap-core-help/wiki/images/105.png
 [106.png]: https://github.com/zaproxy/zap-core-help/wiki/images/106.png

@@ -24,7 +24,11 @@ ZAP is able to:
 
 WebSocket messages are displayed within the [WebSockets tab][].
 
+The WebSocket add-on adds new [scripts][] and additional endpoints to the ZAP [API][]
+
 
 [The WebSocket API _http_www.w3.org_TR_websockets]: http://www.w3.org/TR/websockets/
 [The WebSocket Protocol _RFC6455_ _https_tools.ietf.org_html_rfc6455]: https://tools.ietf.org/html/rfc6455
 [WebSockets tab]: HelpAddonsWebsocketTab
+[scripts]: HelpAddonsWebsocketScript
+[API]: HelpAddonsWebsocketApi

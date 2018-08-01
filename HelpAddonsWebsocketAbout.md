@@ -10,6 +10,17 @@ ZAP Dev Team
 
 ## History ##
 
+### Version 18 - 2018/08/01 ###
+
+ *  Allow to reopen WebSocket connection to (re)send messages (Issue 4290).
+
+### Version 17 - 2018/07/13 ###
+
+ *  Register WebSocket Sender script type also in daemon mode.
+ *  Fix an exception when dispatching events.
+ *  Fix an exception while uninstalling the add-on with no GUI (Issue 4815).
+ *  Remove event consumers when channel is no longer in expected state.
+
 ### Version 16 - 2018/06/05 ###
 
  *  Tweak About help page.

@@ -26,7 +26,7 @@ Looks for cookies set during HTTPS sessions, raises an alert for those that are 
 
 ## Cross Domain Script Inclusion ##
 
-Validates whether or not scripts are included from domains other than the domain hosting the content. By looking at the "src" attributes of "script" tags in the response.
+Validates whether or not scripts are included from domains other than the domain hosting the content. By looking at the "src" attributes of "script" tags in HTML responses.
 Allowed Cross-Domain scripts:
 
  *  Any script with a non-empty "integrity" attribute is ignored - the integrity value is not checked as this will be checked by the browser
@@ -45,6 +45,8 @@ For content served via HTTPS analyse all the src attributes in the response look
 ## Private Address Disclosure ##
 
 Checks the response content for inclusion of RFC 1918 IPv4 addresses as well as Amazon EC2 private hostnames (for example, ip-10-0-56-78). This information can give an attacker useful information about the IP address scheme of the internal network, and might be helpful for further attacks targeting internal systems.
+
+This passive scanner may generate false positives in the case of larger dotted numeric strings, such as vp09.02.51.10.01.09.16, where the latter 4 octets appear to be a RFC 1918 IPv4 address. After review an analyst can mark such alerts as False Positives in ZAP. For handling during repeated scans the "Context Alert Filters" add-on could be leveraged.
 
 ## Session Id in URL Rewrite ##
 

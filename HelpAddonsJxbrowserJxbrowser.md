@@ -1,6 +1,7 @@
 # JxBrowser #
 
-JxBrowser is an embedded browser based on Chromium. It has no other external dependencies so you can be sure that it will work out of the box. It's bundled JxBrowser 6.22 (in the OS specific add-ons).
+JxBrowser is an embedded browser based on Chromium. It has no other external dependencies so you can be sure that it will work out of the box.
+The version of JxBrowser supported is 6.23 (in the OS specific add-ons).
 You can launch as many instances as you like and they will all be automatically configured to proxy via ZAP.
 It also now accepts 'invalid' certificates by default, which includes the ZAP root certificate.
 

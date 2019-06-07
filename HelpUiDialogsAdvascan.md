@@ -11,10 +11,10 @@ If the starting point is in one or more [Contexts][] then you will be able to ch
 If that context has any [Users][] defined then you will be able to select one of them.
 If you select one of the users then the active scan will be performed as that user, with ZAP (re)authenticating as that user whenever necessary.
 
-If you select 'recurse' then all of the nodes underneath the one selected will also be scanned.
+If you select 'Recurse' then all of the nodes underneath the one selected will also be scanned.
 Custom input vectors are only supported if this option is not selected.
 
-If you select 'Show advanced options' then the following tabs will be shown which provide fine grain control over the active scanning process.
+If you select 'Show Advanced Options' then the following tabs will be shown which provide fine grain control over the active scanning process.
 
 Clicking on the 'Reset' button will reset all of the options to their default values.
 
@@ -26,7 +26,7 @@ Clicking on the 'Reset' button will reset the input vectors to the default optio
 ### Custom Vectors ###
 
 The Custom Vectors tab allows you specify specific locations in the request to attack.
-Custom Vectors are only available if the 'recurse' option on the first tab is not selected.
+Custom Vectors are only available if the 'Recurse' option on the first tab is not selected.
 To add custom input vectors highlight the characters you want to attack in the request and click the 'Add' button.
 You can add as many custom input vectors as you want.
 To remove custom input vectors highlight any of the selected characters and click the 'Remove' button.

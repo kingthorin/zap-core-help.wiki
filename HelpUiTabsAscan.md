@@ -35,9 +35,9 @@ The nodes can be included again via the [Session Properties][] dialog
 This will prevent the selected nodes from being spidered.
 The nodes can be included again via the [Session Properties][] dialog
 
-### Resend... ###
+### Open/Resend with Request Editor... ###
 
-This will bring up the [Resend dialog][] which allows you to resend the request after making any changes to it that you want to.
+This will bring up the [Manual Request Editor dialog][] which allows you to resend the request after making any changes to it that you want to.
 
 ### New Alert... ###
 
@@ -70,14 +70,14 @@ This will open the URL of the selected node in your default browser.
 
 
 [active scan]: HelpStartConceptsAscan
-[equalizer.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/equalizer.png
+[equalizer.png]: images/fugue/equalizer.png
 [Scan Policy Manager]: HelpUiDialogsScanpolicymgr
 [scan policies]: HelpStartConceptsScanpolicy
 [Active Scan dialog]: HelpUiDialogsAdvascan
-[system-monitor.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/system-monitor.png
+[system-monitor.png]: images/fugue/system-monitor.png
 [Scan Progress dialog]: HelpUiDialogsScanprogress
 [Session Properties]: HelpUiDialogsSessionSessprop
-[Resend dialog]: HelpUiDialogsResend
+[Manual Request Editor dialog]: HelpUiDialogsMan_req
 [Add Alert dialog]: HelpUiDialogsAddalert
 [alert]: HelpStartConceptsAlerts
 [Sites tab]: HelpUiTabsSites

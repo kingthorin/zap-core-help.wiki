@@ -10,7 +10,6 @@ The toolbar shows information about a scan and allows to control it. It provides
  *  ![pause button][] Pause (and ![resume button][] resume) the selected spider scan;
  *  ![stop button][] Stop the selected spider scan;
  *  ![clean scans button][] Clean completed scans;
- *  ![show messages button][] Show/Hide Messages - shows/hides a tab (called Messages) that displays all HTTP messages sent by the selected spider scan;
  *  ![spider options button][] Open the [Spider Options screen][].
 
 The progress bar shows how far the selected spider scan has progressed. It is also shown the number of active spider scans and the number of URIs found for the selected scan.
@@ -22,7 +21,16 @@ For each URI found you can see:
  *  URI - the resource found
  *  Flags - any information about the URI (e.g. if it's a seed or why was it not processed)
 
-For each spider message, shown under the Messages tab, you can see details of the request sent and response received, moreover it's indicated, in the column `Processed`, whether or not the message was processed (that is, the response was successfully received and parsed).
+For each spider message, shown under the Messages tab, you can see details of the request sent and response received. The `Processed` column, indicates whether:
+
+ *  ![successful parse][]Successfully - the response was successfully received and parsed
+ *  ![no parse][]Empty Message - the response was not parsed because it was empty
+ *  ![no parse][]I/O Error - an input/output error occurred while fetching the response
+ *  ![no parse][]Max Children - the response was not parsed because the corresponding parent Sites node already has more child nodes than the maximum allowed
+ *  ![no parse][]Max Depth - the response was not parsed because it passed the maximum depth allowed
+ *  ![no parse][]Max Size - the response was not parsed because its size is not under the maximum allowed
+ *  ![no parse][]Not Text - the response was not parsed because it's not text, for example, an image
+ *  ![no parse][]Spider Stopped - the response was not fetched or parsed because the spider was already stopped
 
 ## See also ##
 
@@ -49,10 +57,11 @@ For each spider message, shown under the Messages tab, you can see details of th
 
 [Spider]: HelpStartConceptsSpider
 [Spider dialog]: HelpUiDialogsSpider
-[pause button]: https://github.com/zaproxy/zap-core-help/wiki/images/16/141.png
-[resume button]: https://github.com/zaproxy/zap-core-help/wiki/images/16/131.png
-[stop button]: https://github.com/zaproxy/zap-core-help/wiki/images/16/142.png
-[clean scans button]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/broom.png
-[show messages button]: https://github.com/zaproxy/zap-core-help/wiki/images/16/178.png
-[spider options button]: https://github.com/zaproxy/zap-core-help/wiki/images/16/041.png
+[pause button]: images/16/141.png
+[resume button]: images/16/131.png
+[stop button]: images/16/142.png
+[clean scans button]: images/fugue/broom.png
+[spider options button]: images/16/041.png
 [Spider Options screen]: HelpUiDialogsOptionsSpider
+[successful parse]: images/16/152.png
+[no parse]: images/16/149.png

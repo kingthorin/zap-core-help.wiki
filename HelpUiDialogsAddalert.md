@@ -11,7 +11,7 @@ The dialog has the following fields:
 
 The type of the alert is a pull down field which allows you to select one of a prepopulated set of issue types.
 You can also enter your own text or change the text of one of the items you selected.
-If you select on of the existing types then the Description, Solution and Other Info fields will be populated with text associated with the item you chose.
+If you select one of the existing types then the Description, Solution and Other Info fields will be populated with text associated with the item you chose.
 
 ### Risk ###
 
@@ -80,6 +80,7 @@ A pull down field which allows you to specify how confident you are in the valid
 
 A pull down field which allows you to specify which parameter the issue is associated with.
 The field is prepopulated with any URL and FORM parameters found, but you can also enter your own parameter name.
+Array parameters (in URL query component and `x-www-form-urlencoded` request body) are identified with its index. For example, for a request containing `choices[]=ChoiceA&choices[]=ChoiceB` the first parameter would be identified as `choices[0]` and the second as `choices[1]`.
 
 ### Description ###
 

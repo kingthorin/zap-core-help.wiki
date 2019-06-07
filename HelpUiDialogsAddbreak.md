@@ -1,9 +1,18 @@
-# Add Break Point dialog #
+# Add/Edit Break Point dialog #
 
-This allows you to set a [break point][] on a URL.
+This dialogue allows you to add and edit [HTTP break points][].
 
-The break point is defined via a regex expression.
-If you visit a URL which matches this expression then ZAP will intercept it and allow you to change either the request and/or the response.
+A break point is defined by the following fields:
+
+ *  **Location** \- where the `String` is checked in the HTTP message: `URL`, `Request Header`, `Request Body`, `Response Header`, or `Response Body`.
+ *  **Match** \- how the `String` is interpreted, `Regex` or `Contains`, for regular expression or exact match, respectively, in the `Location`. The regular expression does not need to match the whole content of the `Location`.
+ *  **String** \- the string that triggers the break point.
+ *  **Inverse** \- if the result of the `Match` should be the inverse.
+ *  **Ignore case** \- if the case of the `String` should be ignored.
+
+If you proxy a HTTP message that matches a break point then ZAP will intercept it and allow you to change either the request and/or the response.
+
+**Note:** ZAP will warn and prevent adding break points with a fragment identifier component (`#`), if the break point has match `Contains` and location `URL`. Such break point would not work because the fragment identifier is not sent to the server.
 
 ## Accessed via ##
 
@@ -40,4 +49,4 @@ If you visit a URL which matches this expression then ZAP will intercept it and 
 </table>
 
 
-[break point]: HelpStartConceptsBreakpoints
+[HTTP break points]: HelpStartConceptsBreakpoints

@@ -2,10 +2,6 @@
 
 This menu handles the tools and general options.
 
-### Filter.... ###
-
-This displays the [Filter dialog][].
-
 ### Browse API ###
 
 Opens the [ZAP API][] in the system's default browser.
@@ -42,7 +38,6 @@ Note that [add-ons][] can add additional menu items.
 </table>
 
 
-[Filter dialog]: HelpUiDialogsFilter
 [ZAP API]: HelpStartConceptsApi
 [Encode_Decode_Hash dialog]: HelpUiDialogsEnc_dec
 [Manual Request Editor dialog]: HelpUiDialogsMan_req

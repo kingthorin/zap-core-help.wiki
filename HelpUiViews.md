@@ -69,11 +69,6 @@ Note that [add-ons][] can add additional views.
    <td><a href="HelpUiDialogsMan_req" rel="nofollow">Manual Request dialog</a></td>
    <td></td>
   </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpUiDialogsResend" rel="nofollow">Resend dialog</a></td>
-   <td></td>
-  </tr> 
  </tbody>
 </table>
 

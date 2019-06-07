@@ -31,11 +31,6 @@ The UI includes the following dialogs or popups:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpUiDialogsFilter" rel="nofollow">Filter</a></td>
-   <td></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpUiDialogsFind" rel="nofollow">Find</a></td>
    <td></td>
   </tr> 
@@ -67,11 +62,6 @@ The UI includes the following dialogs or popups:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpUiDialogsPersistsession" rel="nofollow">Persist Session</a></td>
-   <td></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpUiDialogsResend" rel="nofollow">Resend</a></td>
    <td></td>
   </tr> 
   <tr>

@@ -10,27 +10,27 @@ Alerts are shown in the UI with a flag indicating the risk:
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><img src="https://github.com/zaproxy/zap-core-help/wiki/images/16/071.png" align="bottom" width="16" height="16" />&nbsp; High</td>
+   <td><img src="images/16/071.png" align="bottom" width="16" height="16" />&nbsp; High</td>
    <td></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><img src="https://github.com/zaproxy/zap-core-help/wiki/images/16/076.png" align="bottom" width="16" height="16" />&nbsp; Medium</td>
+   <td><img src="images/16/076.png" align="bottom" width="16" height="16" />&nbsp; Medium</td>
    <td></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><img src="https://github.com/zaproxy/zap-core-help/wiki/images/16/074.png" align="bottom" width="16" height="16" />&nbsp; Low</td>
+   <td><img src="images/16/074.png" align="bottom" width="16" height="16" />&nbsp; Low</td>
    <td></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><img src="https://github.com/zaproxy/zap-core-help/wiki/images/16/073.png" align="bottom" width="16" height="16" />&nbsp; Informational</td>
+   <td><img src="images/16/073.png" align="bottom" width="16" height="16" />&nbsp; Informational</td>
    <td></td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><img src="https://github.com/zaproxy/zap-core-help/wiki/images/16/072.png" align="bottom" width="16" height="16" />&nbsp; False Positive</td>
+   <td><img src="images/16/072.png" align="bottom" width="16" height="16" />&nbsp; False Positive</td>
    <td></td>
   </tr> 
  </tbody>

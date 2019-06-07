@@ -68,5 +68,5 @@ By default the maximum time the chart will cover is 10 minutes, you can change t
 
 
 [active scan]: HelpStartConceptsAscan
-[137.png]: https://github.com/zaproxy/zap-core-help/wiki/images/10/137.png
+[137.png]: images/10/137.png
 [Options Active Scan screen]: HelpUiDialogsOptionsAscan

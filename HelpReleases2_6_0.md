@@ -27,6 +27,7 @@ We have also added even more security headers to the API including a strong Cont
  *  Issue 368 : API - report URLS just found by spider
  *  Issue 689 : Improve Scope management
  *  Issue 958 : Java version identification when an environment variable for Java is exported
+ *  Issue 1644 : Add response headers to Params tab
  *  Issue 1853 : Allow to active scan a Context through ZAP API
  *  Issue 1952 : Do not allow Contexts with same name
  *  Issue 2117 : set / update default threshold and strength for a scan policy

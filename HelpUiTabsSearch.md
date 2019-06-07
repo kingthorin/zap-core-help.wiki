@@ -53,6 +53,12 @@ This identifies the specified node as a login request for the specified context.
 You may only have one node identified as such in any one context.
 The [Session Context Authentication][] screen will be displayed to allow you to make any additional changes.
 
+#### *Context name* JSON-based Auth Login request ####
+
+This identifies the specified node as a login request for the specified context.
+You may only have one node identified as such in any one context.
+The [Session Context Authentication][] screen will be displayed to allow you to make any additional changes.
+
 #### *Context name* Data driven node ####
 
 This identifies the specified node as [Data driven content][] for the specified context.
@@ -78,9 +84,9 @@ The nodes can be included again via the [Session Properties][] dialog
 This will prevent the selected nodes from being spidered.
 The nodes can be included again via the [Session Properties][] dialog
 
-### Resend... ###
+### Open/Resend with Request Editor... ###
 
-This will bring up the [Resend dialog][] which allows you to resend the request after making any changes to it that you want to.
+This will bring up the [Manual Request Editor dialog][] which allows you to resend the request after making any changes to it that you want to.
 
 ### New Alert... ###
 
@@ -111,9 +117,9 @@ This will open the URL of the selected node in your default browser.
 </table>
 
 
-[049.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/049.png
-[107.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/107.png
-[108.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/108.png
+[049.png]: images/16/049.png
+[107.png]: images/16/107.png
+[108.png]: images/16/108.png
 [Request]: HelpUiTabsRequest
 [Response tabs]: HelpUiTabsResponse
 [Active Scan dialog]: HelpUiDialogsAdvascan
@@ -126,7 +132,7 @@ This will open the URL of the selected node in your default browser.
 [Data driven content]: HelpStartConceptsDdc
 [Session Context Structure]: HelpUiDialogsSessionContext-struct
 [Session Properties]: HelpUiDialogsSessionSessprop
-[Resend dialog]: HelpUiDialogsResend
+[Manual Request Editor dialog]: HelpUiDialogsMan_req
 [Add Alert dialog]: HelpUiDialogsAddalert
 [alert]: HelpStartConceptsAlerts
 [History tab]: HelpUiTabsHistory

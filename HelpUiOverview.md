@@ -1,6 +1,6 @@
-# UI Overview #
+# Desktop UI Overview #
 
-The UI is made up of:
+The Desktop UI is made up of:
 
 <table> 
  <tbody>
@@ -116,6 +116,11 @@ This is displayed on the bottom and is where useful information is displayed.
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> <a href="HelpUiTabsOutput" rel="nofollow">Output tab</a></td>
    <td>This shows various informational messages</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> <a href="HelpUiTabsCallbacks" rel="nofollow">Callbacks tab</a></td>
+   <td>This shows informational about callback requests that ZAP has received</td>
   </tr> 
  </tbody>
 </table>

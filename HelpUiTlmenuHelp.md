@@ -16,7 +16,7 @@ The dialog includes an "Open" button, which assuming the OS supports the necessa
 
 This checks to see if you are running the latest version of ZAP.
 
-### OWASP ZAP User Guide ###
+### OWASP Desktop ZAP User Guide ###
 
 Displays this help file.
 

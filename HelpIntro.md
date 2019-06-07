@@ -1,6 +1,6 @@
-# OWASP ZAP User Guide #
+# OWASP ZAP Desktop User Guide #
 
-Welcome to the The OWASP Zed Attack Proxy (ZAP) User Guide.
+Welcome to the The OWASP Zed Attack Proxy (ZAP) Desktop User Guide.
 
 This is available both as context sensitive help within ZAP and online at https://github.com/zaproxy/zap-core-help/wiki/HelpIntro
 
@@ -57,10 +57,6 @@ ZAP is a fork of the open source variant of the [Paros Proxy][].
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="https://en.wikipedia.org/wiki/Proxy_server" rel="nofollow">Wikipedia entry for proxies</a></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="http://www.parosproxy.org" rel="nofollow">Paros proxy</a></td>
   </tr> 
  </tbody>
 </table>

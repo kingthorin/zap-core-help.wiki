@@ -55,7 +55,6 @@ Note that if you do have any problems with this release then there is also a new
  *  Issue 3559 : ZAP API option to output report in JSON format
  *  Issue 3574 : Show the add-on name in Extensions panel
  *  Issue 3587 : Allow to use system's locale for formatting
- *  Issue 3594 : ZAP API Ability to specify domains/addresses that API will be served from
  *  Issue 3595 : Print args and error msg when failed to parse args
  *  Issue 3599 : Always attack Data Driven Nodes
  *  Issue 3619 : Show plugin as OFF, in policy panels, if disabled
@@ -126,7 +125,7 @@ Note that if you do have any problems with this release then there is also a new
  *  Issue 3411 : Clear cached certs when setting Root CA cert
  *  Issue 3440 : Log Exception when the provided config file could not be parsed
  *  Issue 3456 : Bug: Paused Scans Wiped Out when Persisting a Session
- *  Issue 3459 : Enhancement: Prescan Output is Confusing. Please Clarify.
+ *  Issue 3459 : Prescan Output is Confusing. Please Clarify.
  *  Issue 3490 : Poor font rendering on linux
  *  Issue 3531 : Docker scripts might get stuck on "Records to passive scan" seemingly indefinitely
  *  Issue 3555 : Changing Session Name, doesn't Update the Window Name
@@ -171,6 +170,7 @@ Note that if you do have any problems with this release then there is also a new
  *  Issue 4028 : Warn when check for updates fails
  *  Issue 4056 : Use realm as domain for NTLM authentication
  *  Issue 4065 : Deleting a parent URL in History tab should not delete all child URLs
+ *  Issue 4079 : Cookie with unknown path is falsely rejected by ZAP
 
 ## ZAP API Breaking Changes: ##
 

@@ -73,7 +73,7 @@ This will copy the selected string to the clipboard.
 [break point]: HelpStartConceptsBreakpoints
 [Top Level Toolbar]: HelpUiTltoolbar
 [Views]: HelpUiViews
-[101grey.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/101grey.png
-[101.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/101.png
+[101grey.png]: images/16/101grey.png
+[101.png]: images/16/101.png
 [Find dialog]: HelpUiDialogsFind
 [Encode_Decode_Hash dialog]: HelpUiDialogsEnc_dec

@@ -30,7 +30,7 @@ Significant new functionality has been implemented in a separate tree under the 
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td> http://www.parosproxy.org</td>
+   <td> <a href="https://sourceforge.net/projects/paros/" rel="nofollow">https://sourceforge.net/projects/paros/</a></td>
    <td>the Paros proxy</td>
   </tr> 
  </tbody>

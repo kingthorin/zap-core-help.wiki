@@ -174,7 +174,7 @@ Currently Dynamic SSL is not working when using Google Chrome. This is because o
 [Request]: HelpUiTabsRequest
 [Response]: HelpUiTabsResponse
 [Search tab]: HelpUiTabsSearch
-[101grey.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/101grey.png
+[101grey.png]: images/16/101grey.png
 [break point]: HelpStartConceptsBreakpoints
-[101.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/101.png
+[101.png]: images/16/101.png
 [Option_ Connection]: HelpUiDialogsOptionsConnection

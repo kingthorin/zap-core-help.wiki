@@ -2,7 +2,7 @@
 
 The Options Connection screen allows you to configure the ZAP connection options:
 
-### Timeout in seconds ###
+### Timeout (in seconds) ###
 
 This makes is easier to test slow applications.
 
@@ -12,7 +12,16 @@ The user agent that ZAP should use when creating HTTP messages (for example, spi
 
 ### Single Cookie Request Header ###
 
-Controls whether the ZAP's managed cookies ([Enable Session Tracking (Cookie)][Enable Session Tracking _Cookie]) should be set on a single "Cookie" request header or multiple "Cookie" request headers, when sending an HTTP request to the server.
+Controls whether the ZAP's managed cookies (Enable (Global) HTTP State) should be set on a single "Cookie" request header or multiple "Cookie" request headers, when sending an HTTP request to the server.
+
+### Enable (Global) HTTP State ###
+
+This allows session details stored in cookies to be tracked.
+This option must be selected to enable the "Use current tracking session" checkbox in the [Manual Request Editor dialogs][].
+Session tracking ensures that any requests are sent with the latest session details.
+For example you may record a session when logged in as one user and then logout and login as another user.
+If you resend a request from the first session without session tracking then it will use the cookies from the first session.
+If you resend the same request with session tracking then it will use the cookies from the second session.
 
 ### DNS ###
 
@@ -33,12 +42,12 @@ The option can also be set using the `-config` command line argument with the ke
 Allows to choose the SSL/TLS versions enabled for outgoing connections (for example, to servers). At least one version must be enabled, versions unsupported by the JRE will be unselected and disabled.
 The option SSLv2Hello must be selected in conjunction with at least one SSL/TLS version.
 
-### Use Proxy chain ###
+### Use Proxy Chain ###
 
 This section allows you to connect to another proxy for outgoing connections.
 This is often required in a corporate environment.
 
-### Proxy authentication ###
+### Proxy Authentication ###
 
 This section allows you to configure the outgoing proxy authentication.
 
@@ -65,4 +74,4 @@ This section allows you to configure the outgoing proxy authentication.
 </table>
 
 
-[Enable Session Tracking _Cookie]: HelpUiTlmenuEdit
+[Manual Request Editor dialogs]: HelpUiDialogsMan_req

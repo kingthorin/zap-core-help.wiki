@@ -10,7 +10,7 @@ In short words, every data send to and received from the server is encrypted/dec
 
 ## ZAP Root CA certificate ##
 
-Imagine your're visiting multiple SSL protected sites. Every time your browser connects such a site, a new SSL certificate is created. But, these certificates are not trusted by anyone (because self created by ZAP). In other words, your browser will not accept such certificates in the first place. You may familiar with such situations, when your browser complains certificate error but you manually can create an exception rule for that server.
+Imagine you're visiting multiple SSL protected sites. Every time your browser connects such a site, a new SSL certificate is created. But, these certificates are not trusted by anyone (because self created by ZAP). In other words, your browser will not accept such certificates in the first place. You may familiar with such situations, when your browser complains certificate error but you manually can create an exception rule for that server.
 
 Every certificate created by ZAP is in the direct chain of trust from the "ZAP Root CA" certificate. (For more details about chain of trust, use your favorite search engine ;-) ) This means, you (your browser) only have to trust the ZAP Root CA once, and any further certificates are automatically trusted. In other words, once you've added the ZAP Root CA certificate to your list of trusted Root CAs, your browser doesn't recognize the man in the middle.
 
@@ -62,7 +62,7 @@ Any HTTPS client you want to use, has to know the OWASP Root CA certificate as '
 
 ### Windows / Internet Explorer ###
 
-The easiest way is to click on [view][] and choose 'Install certificate'. Alternatively, you can save/export your generated certificate (copy it to you target computer) and double click the .CER file. When doing so, the regular Windows wizard for certificate installation assistance is poping up. In the this wizard manually choose the certificate store. Do NOT let Windows choose automatically the certificate store. Choose 'trusted root certificates' as store and finalize the wizard.
+The easiest way is to click on [view][] and choose 'Install certificate'. Alternatively, you can save/export your generated certificate (copy it to you target computer) and double click the .CER file. When doing so, the regular Windows wizard for certificate installation assistance is poping up. In this wizard manually choose the certificate store. Do NOT let Windows choose automatically the certificate store. Choose 'trusted root certificates' as store and finalize the wizard.
 
 After successfully installation, you can check the certificate.
 
@@ -103,6 +103,6 @@ When adding self generated Root CA certificates to your list of trusted root cer
 </table>
 
 
-[man in the middle]: https://github.com/zaproxy/zap-core-help/wiki/images/maninthemiddle.png
+[man in the middle]: images/maninthemiddle.png
 [installation]: HelpUiDialogsOptionsDynsslcert#install
 [view]: HelpUiDialogsOptionsDynsslcert#view

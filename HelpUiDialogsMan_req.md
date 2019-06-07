@@ -1,6 +1,6 @@
 # Manual Request Editor dialog #
 
-This dialog allows you to create a request from scratch which will be submitted to the specified target.
+This dialog allows you to create a request from scratch which will be submitted to the specified target, or resend an existing request after making any changes to it that you want to.
 
 ## Request tab ##
 
@@ -23,7 +23,7 @@ This changes the display so that the header and body are shown in one pane.
 
 ### ![cookie.png][]  Use current tracking session ###
 
-See the 'Enable session tracking (Cookie)' menu item in the [Edit menu][].
+See the 'Enable (Global) HTTP State' option in the [Options Connection screen][].
 
 
 ### ![118.png][]  Follow redirect ###
@@ -74,6 +74,16 @@ If you have highlighted any text then this will be automatically included in the
    <td> <a href="HelpUiTlmenuTools" rel="nofollow">Top level Tools menu</a></td>
    <td>'Manual Request Editor ...' menu item</td>
   </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> <a href="HelpUiTabsSites" rel="nofollow">Sites tab</a></td>
+   <td>'Open/Resend with Request Editor...' right click menu item</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> <a href="HelpUiTabsHistory" rel="nofollow">History tab</a></td>
+   <td>'Open/Resend with Request Editor...' right click menu item</td>
+  </tr> 
  </tbody>
 </table>
 
@@ -96,13 +106,13 @@ If you have highlighted any text then this will be automatically included in the
 
 
 [Views]: HelpUiViews
-[view_split.png]: https://github.com/zaproxy/zap-core-help/wiki/images/view_split.png
-[view_all.png]: https://github.com/zaproxy/zap-core-help/wiki/images/view_all.png
-[cookie.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/cookie.png
-[Edit menu]: HelpUiTlmenuEdit
-[118.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/118.png
-[layout_tabbed.png]: https://github.com/zaproxy/zap-core-help/wiki/images/layout_tabbed.png
-[layout_vertical_split.png]: https://github.com/zaproxy/zap-core-help/wiki/images/layout_vertical_split.png
-[layout_horizontal_split.png]: https://github.com/zaproxy/zap-core-help/wiki/images/layout_horizontal_split.png
+[view_split.png]: images/view_split.png
+[view_all.png]: images/view_all.png
+[cookie.png]: images/fugue/cookie.png
+[Options Connection screen]: HelpUiDialogsOptionsConnection
+[118.png]: images/16/118.png
+[layout_tabbed.png]: images/layout_tabbed.png
+[layout_vertical_split.png]: images/layout_vertical_split.png
+[layout_horizontal_split.png]: images/layout_horizontal_split.png
 [Find dialog]: HelpUiDialogsFind
 [Encode_Decode dialog]: HelpUiDialogsEnc_dec

@@ -38,6 +38,14 @@ This method is used for websites / webapps where authentication is done by submi
 
 When using this authentication method, configuring a User for the context requires setting up the *username/password* pair of credentials that are used for the form based authentication.
 
+If the application requires submitting the anti-CSRF token presented in the login page, ZAP will handle it automatically. Make sure the token name is configured in [Options Anti CSRF screen][].
+
+### JSON-Based Authentication ###
+
+This method is used for websites / webapps where authentication is done by submitting a JSON object to a 'login url' using a 'username/password' pair of authentication credentials. Re-authentication is possible. Configuration can be done using the [Session Contexts Dialog][Session Properties] or using the contextual PopupMenu: *Flag as... JSON-Based Authentication Login Request*.
+
+When using this authentication method, configuring a User for the context requires setting up the *username/password* pair of credentials that are used for the authentication.
+
 ### HTTP/NTLM Authentication ###
 
 This method is used for websites / webapps where authentication is enforced using the HTTP or NTLM Authentication mechanisms employing HTTP message headers. Three authentication schemes are supported: Basic, Digest and NTLM. Re-authentication is possible, as the authentication headers are sent with every authenticated request. Configuration can be done using the [Session Contexts Dialog][Session Properties].
@@ -58,11 +66,12 @@ A configuration example showing how to fully configure a webapp that uses *form-
 2.  set up the session management method to *Cookie-based Session Management*
 3.  make sure your browser proxies everything through ZAP and log into your application using the browser
 4.  go to ZAP and identify the request that was done for the login (most usually it's a HTTP POST request containing the username and the password and possibly other elements)
-5.  right click on the request and Flag as Context... Form-based Auth Login Request
-6.  a window will be opened already containing the request URL and the parameters (if any). Use the dropdown options to select which of the parameters correspond to the username and to the password
-7.  then you need to tell ZAP how to identify whether an authentication succeeded or not. You can do this by setting logged in or logged out indicators. These are regex patterns which, if found in a response, tell ZAP whether it's authenticated or not (e.g. presence of a http://example.com/logout link or the presence of a 'Welcome, User X'). Only one of them is necessary. To set one of them, either type the regex directly in the Session Properties -> Authentication -> Logged In Indicator, either find an authenticated message in the Sites Tree, select it, open the Response View and select the text you wish to define as the indicator using the mouse and select the Flag as Context... Logged in indicator right-click menu option.
-8.  define as many users as you need in the Session Properties -> Users section.
-9.  after this step, various actions are available in ZAP. For example, you can now select the user in [Spider dialogue][]. Or, using the Forced User Mode, you can force all the interactions that go through ZAP for a given Context to be from the perspective of a User. The User Forced Mode is enabled via the previous-to-last button in the toolbar (the one with the user and the lock) and is configured via Session Properties -> Forced User Mode.
+5.  If there is an anti-CSRF token in the login request, add the token name in [Options Anti CSRF screen][], if not present.
+6.  right click on the request and Flag as Context... Form-based Auth Login Request
+7.  a window will be opened already containing the request URL and the parameters (if any). Use the dropdown options to select which of the parameters correspond to the username and to the password
+8.  then you need to tell ZAP how to identify whether an authentication succeeded or not. You can do this by setting logged in or logged out indicators. These are regex patterns which, if found in a response, tell ZAP whether it's authenticated or not (e.g. presence of a http://example.com/logout link or the presence of a 'Welcome, User X'). Only one of them is necessary. To set one of them, either type the regex directly in the Session Properties -> Authentication -> Logged In Indicator, either find an authenticated message in the Sites Tree, select it, open the Response View and select the text you wish to define as the indicator using the mouse and select the Flag as Context... Logged in indicator right-click menu option.
+9.  define as many users as you need in the Session Properties -> Users section.
+10. after this step, various actions are available in ZAP. For example, you can now select the user in [Spider dialogue][]. Or, using the Forced User Mode, you can force all the interactions that go through ZAP for a given Context to be from the perspective of a User. The User Forced Mode is enabled via the previous-to-last button in the toolbar (the one with the user and the lock) and is configured via Session Properties -> Forced User Mode.
 
 Most of the steps above apply as well for other authentication methods. The only things that change when trying to configure authentication using a different method are steps 3, 4, 5 and 6. Instead of these, select the authentication method required from the drop-down list and configure it as needed. More details about configuring each type of authentication can be above and [here][].
 
@@ -107,6 +116,11 @@ Most of the steps above apply as well for other authentication methods. The only
    <td><a href="HelpStartConceptsUsers" rel="nofollow">Users</a></td> 
    <td>for an overview of Users</td> 
   </tr> 
+  <tr> 
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
+   <td><a href="HelpStartConceptsAnticsrf" rel="nofollow">Anti-CSRF tokens</a></td> 
+   <td>for an overview of anti-CSRF tokens</td> 
+  </tr> 
  </tbody>
 </table>
 
@@ -115,5 +129,6 @@ Most of the steps above apply as well for other authentication methods. The only
 [Users]: HelpStartConceptsUsers
 [Session Properties]: HelpUiDialogsSessionContexts#auth
 [session management method]: HelpStartConceptsSessionManagement
+[Options Anti CSRF screen]: HelpUiDialogsOptionsAnticsrf
 [Spider dialogue]: HelpUiDialogsSpider
 [here]: HelpUiDialogsSessionContexts

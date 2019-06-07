@@ -8,15 +8,17 @@ There is a set of screens for each context you define.
 
 This allows you to set the context name and description.
 
-### Include in context ###
+### Include in Context ###
 
 This allows you to manage the URLs which will be included in the context.
 URLs which dont match any of the regexs will not be included in the context.
+**Note:** The regular expressions must match the whole URL.
 
-### Exclude from context ###
+### Exclude from Context ###
 
 This allows you to manage the URLs which will be excluded from the context.
 You only need to specify regexs for URLs that you do not want to include but which match one or more of the 'include' regexes.
+**Note:** The regular expressions must match the whole URL.
 
 ### Structure ###
 

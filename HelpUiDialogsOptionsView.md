@@ -25,6 +25,7 @@ Allows to configure the position of the Response tab with respect to Request tab
 The following options are available:
 
  *  Tabs Side by Side - The Request and Response tabs are side by side. This increases the information that can be displayed but means you cannot see both the request and response at the same time.
+ *  Side by Side in Tab - The Request and Response panels are shown side by side in the same tab. This decreases the information that can be displayed but means you can see both the request and response at the same time.
  *  Panels Side by Side - The Request panel is shown to the left of the Response panel. This decreases the information that can be displayed but means you can see both the request and response at the same time.
  *  Request Shown Above Response - The Request panel is shown above the Response panel. This decreases the information that can be displayed but means you can see both the request and response at the same time.
 
@@ -67,11 +68,16 @@ Once you've enabled time stamps on the output tab you can configure the format y
  </tbody>
 </table>
 
-### Font Size ###
+### Font Controls ###
 
-The default text size used for the ZAP display. If you set this to -1 then the system default size will be used.
+The General Font section controls default text font and size used for the ZAP display, while the Work Panels Font section controls the font used for the top right section of ZAP's main window (Ex: Request/Response, Edit and Resend tool, etc.). If you set this to -1 then the system default size will be used.
 The 'Font Example' field will show you how large the default text will appear.
-This setting will only take effect when ZAP is restarted.
+**Note:** This setting will only take effect when ZAP is restarted.
+
+### Look and Feel ###
+
+Allows to choose the look and feel of ZAP. If empty the default is used, `Nimbus` in Windows and Linux, the native system look and feel in macOS.
+The system property `swing.defaultlaf` takes precedence over this option.
 
 ## See also ##
 

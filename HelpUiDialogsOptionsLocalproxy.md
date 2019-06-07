@@ -1,6 +1,6 @@
 # Options Local Proxies screen #
 
-The Options Connection screen allows you to configure the addresses and ports on which ZAP accepts incoming connections.
+This screen allows you to configure the addresses and ports on which ZAP accepts incoming connections.
 
 
 ## Local Proxy ##
@@ -43,6 +43,17 @@ The security options apply to both the main and all of the additional proxies.
 You can add as many additional addresses and ports for ZAP to listen on as you like.
 This can be useful when testing mobile applications - you can proxy the mobile application via a Wi-Fi interface at the same time as using the backend site directly using a browser proxying through ZAP emulating a mobile user agent.
 
+## Intercepting/Transparent Proxy ##
+
+The local proxies can be used as intercepting/transparent proxies for both HTTP and HTTPS. For HTTPS the client applications (e.g. browser) need to use the TLS extension [Server Name Indication][]. This allows you to set up a testing LANs (or VMs) where all HTTP and HTTPS traffic is proxied regardless of software settings.
+
+For example, if you have a Linux machine you use for testing, you can do something like the following to forward all HTTP and HTTPS traffic to a local proxy listening on `192.168.0.14:8080`:
+
+``````````
+iptables -t nat -A OUTPUT -p tcp --dport 443 -j DNAT --to-destination 192.168.0.14:8080
+iptables -t nat -A OUTPUT -p tcp --dport 80 -j DNAT --to-destination 192.168.0.14:8080
+``````````
+
 ## See also ##
 
 <table> 
@@ -63,3 +74,4 @@ This can be useful when testing mobile applications - you can proxy the mobile a
 
 [AWS EC2 instance_s metadata]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-instance-addressing.html#working-with-ip-addresses
 [API]: HelpUiDialogsOptionsApi
+[Server Name Indication]: https://tools.ietf.org/html/rfc6066#section-3

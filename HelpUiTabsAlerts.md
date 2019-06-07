@@ -24,13 +24,17 @@ Will display the [Add Alert][] dialog which will allow you to change the alert d
 
 **Note:** If multiple alerts are selected in the tree, the most recently selected item is edited.
 
+### ![broom-alerts.png][]  Delete All Alerts ###
+
+Allows to delete all alerts.
+
 ## Right click menu ##
 
 Right clicking on a node will bring up a menu which will allow you to:
 
-### Resend... ###
+### Open/Resend with Request Editor... ###
 
-This will bring up the [Resend dialog][] which allows you to resend the request associated with the alert after making any changes to it that you want to.
+This will bring up the [Manual Request Editor dialog][] which allows you to resend the request associated with the alert after making any changes to it that you want to.
 
 ## See also ##
 
@@ -47,11 +51,12 @@ This will bring up the [Resend dialog][] which allows you to resend the request 
 
 [Alerts]: HelpStartConceptsAlerts
 [Add Alert]: HelpUiDialogsAddalert
-[target.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/target.png
-[target-grey.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/target-grey.png
+[target.png]: images/fugue/target.png
+[target-grey.png]: images/fugue/target-grey.png
 [scope]: HelpStartConceptsScope
-[094.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/094.png
-[earth-grey.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/earth-grey.png
+[094.png]: images/16/094.png
+[earth-grey.png]: images/16/earth-grey.png
 [Sites tab]: HelpUiTabsSites
-[018.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/018.png
-[Resend dialog]: HelpUiDialogsResend
+[018.png]: images/16/018.png
+[broom-alerts.png]: images/fugue/broom-alerts.png
+[Manual Request Editor dialog]: HelpUiDialogsMan_req

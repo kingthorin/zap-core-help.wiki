@@ -6,9 +6,9 @@ It should be noted that modifying most of these options also affects the running
 
 ### Maximum depth to crawl ###
 
-The parameter defines the maximum depth in the crawling process where a page must be found in order for it to be processed. Resources found deeper than this level are not fetched and parsed by the spider.
+The parameter defines the maximum depth in the crawling process where a page must be found in order for it to be processed. Resources found deeper than this level are not fetched and parsed by the spider. The value zero means unlimited depth.
 
-The depth is calculated starting from the seeds, so, if a Spider scan starts with only a single URL (eg. Spider URL), the depth is calculated from this one. However, if the scan starts with multiple seeds (eg. Spider site), a resource is processed if it's depth relative to *any* of the seeds is less than the defined one.
+The depth is calculated starting from the seeds, so, if a Spider scan starts with only a single URL (eg. URL manually specified), the depth is calculated from this one. However, if the scan starts with multiple seeds (eg. recurse and Sites tree node with children), a resource is processed if it's depth relative to *any* of the seeds is less than the defined one.
 
 ### Number of threads used ###
 
@@ -48,7 +48,7 @@ If the spider requests should be sent with the "Referer" header.
 
 If the spider scans should accept cookies while spidering. If enabled the Spider will properly handle any cookies received from the server and will send them back accordingly. If the option is disabled, the Spider will not send any cookies in its requests. For example, this might control whether or not the Spider uses the same session throughout a spidering scan.
 When accepting cookies the cookies are not shared between spider scans, each scan has its own cookie jar.
-This option has low priority, the Spider will respect other (global) options related to the HTTP state. This option is ignored if, for example, the option [Enable Session Tracking (Cookie)][Enable Session Tracking _Cookie] is enabled, when spidering as a [User][] or when a [HTTP Session][] is active.
+This option has low priority, the Spider will respect other (global) options related to the HTTP state. This option is ignored if, for example, the option [Enable (Global) HTTP State][Enable _Global_ HTTP State] is enabled, when spidering as a [User][] or when a [HTTP Session][] is active.
 
 ### Process forms ###
 
@@ -94,6 +94,6 @@ This options defines whether the spider should try to detect OData-specific para
 
 
 [spider]: HelpStartConceptsSpider
-[Enable Session Tracking _Cookie]: HelpUiTlmenuEdit
+[Enable _Global_ HTTP State]: HelpUiDialogsOptionsConnection
 [User]: HelpStartConceptsUsers
 [HTTP Session]: HelpStartConceptsHttpsessions

@@ -45,7 +45,7 @@ A new 'Generate XML Report...' menu item is now included in the top level [Repor
 
 ### Manual Request Editor and Resend dialogs ###
 
-Requests submitted by the [Manual Request Editor][] and [Resend][] dialogs are now shown in the [Sites][] and [History][] tabs.
+Requests submitted by the [Manual Request Editor and Resend dialogs][] are now shown in the [Sites][] and [History][] tabs.
 A new 'Method' pull down allows you to switch between the HTTP methods, this automatically moves parameters between the URL and the body when a POST method is selected or deselected.
 
 ### Alerts UI ###
@@ -61,7 +61,7 @@ The delay in milliseconds between each [active scanner][] request can now be set
 
 The [Sites][] tab now takes up all of the left hand side - this can be changed back via the [Options Display screen][Options Active Scan screen] if required.
 
-The 'toolbar' on the [Request][], [Response][] and [Break][] tabs and the [Manual Request Editor][] and [Resend][] dialogs is now at the top rather than the bottom.
+The 'toolbar' on the [Request][], [Response][] and [Break][] tabs and the [Manual Request Editor and Resend dialogs][] is now at the top rather than the bottom.
 
 The scanner counts in the [footer][] are now displayed on the right hand side.
 
@@ -94,8 +94,7 @@ The scanner counts in the [footer][] are now displayed on the right hand side.
 [spider]: HelpStartConceptsSpider
 [passive scanner]: HelpStartConceptsPscan
 [Reports]: HelpUiTlmenuReport
-[Manual Request Editor]: HelpUiDialogsMan_req
-[Resend]: HelpUiDialogsResend
+[Manual Request Editor and Resend dialogs]: HelpUiDialogsMan_req
 [Sites]: HelpUiTabsSites
 [History]: HelpUiTabsHistory
 [footer]: HelpUiFooter

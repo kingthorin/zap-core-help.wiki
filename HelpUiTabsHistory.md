@@ -92,6 +92,12 @@ This identifies the specified node as a login request for the specified context.
 You may only have one node identified as such in any one context.
 The [Session Context Authentication][] screen will be displayed to allow you to make any additional changes.
 
+#### *Context name* JSON-based Auth Login request ####
+
+This identifies the specified node as a login request for the specified context.
+You may only have one node identified as such in any one context.
+The [Session Context Authentication][] screen will be displayed to allow you to make any additional changes.
+
 #### *Context name* Data driven node ####
 
 This identifies the specified node as [Data driven content][] for the specified context.
@@ -140,9 +146,9 @@ This will bring up the [Add Break Point dialog][] which allows you to set a brea
 If the URL selected has [alerts][] associated with it then they will be listed under this menu.
 Selecting one of the alerts will cause it to be displayed.
 
-### Resend... ###
+### Open/Resend with Request Editor... ###
 
-This will bring up the [Resend dialog][] which allows you to resend the request after making any changes to it that you want to.
+This will bring up the [Manual Request Editor dialog][] which allows you to resend the request after making any changes to it that you want to.
 
 ### New Alert... ###
 
@@ -176,7 +182,7 @@ It will only be enabled for POST requests, if the API is enabled and if Java sup
 
 [Request tab]: HelpUiTabsRequest
 [Response tab]: HelpUiTabsResponse
-[054.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/054.png
+[054.png]: images/16/054.png
 [History Filter dialog]: HelpUiDialogsHist_filter
 [Active Scan]: HelpUiDialogsAdvascan
 [active scan]: HelpStartConceptsAscan
@@ -194,6 +200,6 @@ It will only be enabled for POST requests, if the API is enabled and if Java sup
 [notes]: HelpStartConceptsNotes
 [Add Break Point dialog]: HelpUiDialogsAddbreak
 [alerts]: HelpStartConceptsAlerts
-[Resend dialog]: HelpUiDialogsResend
+[Manual Request Editor dialog]: HelpUiDialogsMan_req
 [Add Alert dialog]: HelpUiDialogsAddalert
 [Sites tab]: HelpUiTabsSites

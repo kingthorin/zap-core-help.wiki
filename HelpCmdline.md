@@ -61,7 +61,7 @@ ZAP supports the following command line options:
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>-dir &lt;dir&gt;</td>
-   <td>Uses the specified directory instead of the default one</td>
+   <td>Uses the specified directory as home directory, instead of the default one. To prevent add-ons (inadvertently) use/override core files ZAP will not start (and show an error) if the home and the installation directories are the same.</td>
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -110,6 +110,16 @@ ZAP supports the following command line options:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-nostdout</td>
+   <td>Disables the default logging through standard output</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-silent</td>
+   <td>Ensures ZAP does not make any unsolicited requests, including check for updates</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>-addoninstall &lt;addon&gt;</td>
    <td>Install the specified add-on from the ZAP Marketplace</td>
   </tr> 
@@ -147,6 +157,21 @@ ZAP supports the following command line options:
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td>-suppinfo</td>
    <td>Outputs details relevant for support and troubleshooting (to the console/standard out). Such as: ZAP version, java version, installed add-ons and version, locale info, operating system, etc.</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-certload &lt;path&gt;</td>
+   <td>Loads the Root CA certificate from the specified file name</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-certpubdump &lt;path&gt;</td>
+   <td>Dumps the Root CA public certificate into the specified file name, this is suitable for importing into browsers</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-certfulldump &lt;path&gt;</td>
+   <td>Dumps the Root CA full certificate (including the private key) into the specified file name, this is suitable for importing into ZAP</td>
   </tr> 
  </tbody>
 </table>

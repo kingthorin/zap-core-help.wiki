@@ -1,7 +1,5 @@
 # Options Global Exclude URL screen #
 
-*Note: this feature is beta.*
-
 This screen allows you to configure the [Global Exclude URL][] regexs in ZAP:
 
 ### Regex ###

@@ -21,12 +21,17 @@ If the Random Port option is unchecked then this is the port that ZAP will liste
 
 ### Test URL ###
 
-This is the test URL that you can try to access from remote systems. All accesses to the Test URL will be recorded in the ZAP log file at INFO level. If you are using the ZAP UI then accesses will also be shown in the [Output tab][].
+This is the test URL that you can try to access from remote systems. All accesses to the Test URL will be recorded in the ZAP log file at INFO level. If you are using the ZAP UI then accesses will also be shown in the [Output tab][], as well as the [Callbacks tab][].
 
 ## See also ##
 
 <table> 
  <tbody>
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> <a href="HelpUiTabsCallbacks" rel="nofollow">Callbacks tab</a></td>
+   <td>&nbsp;</td>
+  </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> <a href="HelpUiOverview" rel="nofollow">UI Overview</a></td>
@@ -42,3 +47,4 @@ This is the test URL that you can try to access from remote systems. All accesse
 
 
 [Output tab]: HelpUiTabsOutput
+[Callbacks tab]: HelpUiTabsCallbacks

@@ -62,6 +62,11 @@ This is useful when using ZAP on small screens.
 This changes the display so that the request and response tabs are side by side.
 This increases the information that can be displayed but means you cannot see both the request and response at the same time.
 
+## ![layout_tabbed_split.png][]  Request and Response panels side by side in the same tab ##
+
+This changes the display so that the request and response panels are shown side by side in the same tab.
+This decreases the information that can be displayed but means you can see both the request and response at the same time.
+
 ## ![layout_vertical_split.png][]  Request shown above Response ##
 
 This changes the display so that the request panel is shown above the response panel.
@@ -156,44 +161,45 @@ Note that [add-ons][] can add additional buttons.
 
 
 [mode]: HelpStartConceptsModes
-[171.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/171.png
+[171.png]: images/16/171.png
 [File menu]: HelpUiTlmenuFile
-[047.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/047.png
-[096.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/096.png
-[camera.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/camera.png
-[024.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/024.png
-[041.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/041.png
+[047.png]: images/16/047.png
+[096.png]: images/16/096.png
+[camera.png]: images/fugue/camera.png
+[024.png]: images/16/024.png
+[041.png]: images/16/041.png
 [Tools menu]: HelpUiTlmenuTools
-[ui-tab-show.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/ui-tab-show.png
-[ui-tab-hide.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/ui-tab-hide.png
-[ui_tab_text.png]: https://github.com/zaproxy/zap-core-help/wiki/images/ui_tab_text.png
-[expand_sites.png]: https://github.com/zaproxy/zap-core-help/wiki/images/expand_sites.png
-[expand_info.png]: https://github.com/zaproxy/zap-core-help/wiki/images/expand_info.png
-[expand_full.png]: https://github.com/zaproxy/zap-core-help/wiki/images/expand_full.png
-[layout_tabbed.png]: https://github.com/zaproxy/zap-core-help/wiki/images/layout_tabbed.png
-[layout_vertical_split.png]: https://github.com/zaproxy/zap-core-help/wiki/images/layout_vertical_split.png
-[layout_horizontal_split.png]: https://github.com/zaproxy/zap-core-help/wiki/images/layout_horizontal_split.png
-[152.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/152.png
-[151.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/151.png
+[ui-tab-show.png]: images/fugue/ui-tab-show.png
+[ui-tab-hide.png]: images/fugue/ui-tab-hide.png
+[ui_tab_text.png]: images/ui_tab_text.png
+[expand_sites.png]: images/expand_sites.png
+[expand_info.png]: images/expand_info.png
+[expand_full.png]: images/expand_full.png
+[layout_tabbed.png]: images/layout_tabbed.png
+[layout_tabbed_split.png]: images/layout_tabbed_split.png
+[layout_vertical_split.png]: images/layout_vertical_split.png
+[layout_horizontal_split.png]: images/layout_horizontal_split.png
+[152.png]: images/16/152.png
+[151.png]: images/16/151.png
 [break point]: HelpStartConceptsBreakpoints
 [Break tab]: HelpUiTabsBreak
 [Options breakpoints screen]: HelpUiDialogsOptionsBreakpoints
-[105.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/105.png
-[105r.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/105r.png
-[106.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/106.png
-[106r.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/106r.png
-[143.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/143.png
-[131.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/131.png
-[150.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/150.png
-[break_add.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/break_add.png
+[105.png]: images/16/105.png
+[105r.png]: images/16/105r.png
+[106.png]: images/16/106.png
+[106r.png]: images/16/106r.png
+[143.png]: images/16/143.png
+[131.png]: images/16/131.png
+[150.png]: images/16/150.png
+[break_add.png]: images/16/break_add.png
 [Add break point]: HelpUiDialogsAddbreak
-[equalizer.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/equalizer.png
+[equalizer.png]: images/fugue/equalizer.png
 [Scan Policy Manager]: HelpUiDialogsScanpolicymgr
 [scan policies]: HelpStartConceptsScanpolicy
-[block.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/block.png
+[block.png]: images/fugue/block.png
 [Manage Add-ons]: HelpUiDialogsManageaddons
-[forcedUserOff.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/forcedUserOff.png
-[forcedUserOn.png]: https://github.com/zaproxy/zap-core-help/wiki/images/fugue/forcedUserOn.png
+[forcedUserOff.png]: images/fugue/forcedUserOff.png
+[forcedUserOn.png]: images/fugue/forcedUserOn.png
 [context]: HelpStartConceptsContexts
 [Session Contexts]: HelpUiDialogsSessionContexts
 [add-ons]: HelpStartConceptsAddons

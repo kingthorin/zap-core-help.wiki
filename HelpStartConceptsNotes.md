@@ -27,4 +27,4 @@ Notes are flagged in the [History tab][] with the ![172.png][] icon.
 
 [Add Note dialog]: HelpUiDialogsAddnote
 [History tab]: HelpUiTabsHistory
-[172.png]: https://github.com/zaproxy/zap-core-help/wiki/images/16/172.png
+[172.png]: images/16/172.png

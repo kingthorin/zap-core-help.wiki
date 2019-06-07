@@ -51,11 +51,6 @@ ZAP provides the following features:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpStartConceptsFilters" rel="nofollow">Filters</a></td>
-   <td></td>
-  </tr> 
-  <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpStartConceptsHttpsessions" rel="nofollow">HTTP Sessions</a></td>
    <td></td>
   </tr> 

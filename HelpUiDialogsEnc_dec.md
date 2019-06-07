@@ -4,7 +4,7 @@ This allows you to encode, decode or hash text.
 
 ## Common fields ##
 
-The dialog has one fields that is common to all of the tabs:
+The dialog has one field that is common to all of the tabs:
 
 ### Text to be encoded/decoded/hashed ###
 
@@ -28,6 +28,14 @@ This read only field will be updated with the URL encoding of the text you enter
 
 This read only field will be updated with the ASCII hex encoding of the text you enter.
 
+### HTML Encode ###
+
+This read only field will be updated with the HTML encoding of the text you enter. For example, the text `"piñata"` would be encoded as `"piñata"`.
+
+### JavaScript Encode ###
+
+This read only field will be updated with the escaped JavaScript literals of the text you enter. For example, the text `"2￠"` would be encoded as `\"2\uFFE0\"`.
+
 ## Decode tab fields ##
 
 This tab has the following fields:
@@ -46,6 +54,14 @@ This read only field will be updated with the URL decoding of the text you enter
 This read only field will be updated with the ASCII hex decoding of the text you enter.
 If there is no valid decoding then the field will be disabled.
 
+### HTML Decode ###
+
+This read only field will be updated with the HTML decoding of the text you enter. For example, the text `"piñata"` would be decoded as `"piñata"`.
+
+### JavaScript Decode ###
+
+This read only field will be updated with the unescaped JavaScript literals of the text you enter. For example, the text `\"2\uFFE0\"` would be decoded as `"2￠"`.
+
 ## Hash tab fields ##
 
 This tab has the following fields:
@@ -57,6 +73,34 @@ This read only field will be updated with the SHA1 hash of the text you enter.
 ### MD5 Hash ###
 
 This read only field will be updated with the MD5 hash of the text you enter.
+
+## Illegal UTF-8 ##
+
+This tab has the following fields:
+
+### 2 byte ###
+
+This read only field will be updated with an illegal UTF-8 character sequence with 2 bytes.
+
+### 3 byte ###
+
+This read only field will be updated with an illegal UTF-8 character sequence with 3 bytes.
+
+### 4 byte ###
+
+This read only field will be updated with an illegal UTF-8 character sequence with 4 bytes.
+
+## Unicode ##
+
+This tab has the following fields:
+
+### Escaped Text ###
+
+This read only field will be updated with escaped Unicode characters. For example, the text `Açores` would be encoded as `%u0041%u00e7%u006f%u0072%u0065%u0073`.
+
+### Unescaped Text ###
+
+This read only field will be updated with the unescaped Unicode characters. For example, the text `%u0041%u00e7%u006f%u0072%u0065%u0073` would be decoded as `Açores`.
 
 ## Accessed via ##
 

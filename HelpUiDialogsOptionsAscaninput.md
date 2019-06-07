@@ -11,7 +11,11 @@ The request elements that the active scanner will target:
 #### URL Query String & Data Driven Nodes ####
 
 Key value pairs in the request URL query, ie after the `?`.
-If there are no query parameters then an arbitrary one will be tested. If [Data Driven Nodes][] are defined within a Context they will be tested.
+If [Data Driven Nodes][] are defined within a Context they will be tested.
+
+##### Add URL Query Parameter? #####
+
+When selected ZAP will add a query parameter to GET requests which did not originally have one. This may increase scan time, however, it may also reveal issues that would otherwise go un-noticed.
 
 #### POST Data ####
 
@@ -73,6 +77,7 @@ If this option is selected then the active scanner will use any enabled script i
 Script input vectors are scripts which you have written or imported into ZAP and allow you to target elements which are not supported by default.
 
 This screen also allows you to configure the parameters which will be ignored by the active scanner.
+Refer to `Parameter` section in [Add Alert][] dialogue for more details about the parameter names.
 
 ## See also ##
 
@@ -99,3 +104,4 @@ This screen also allows you to configure the parameters which will be ignored by
 
 [active scan]: HelpStartConceptsAscan
 [Data Driven Nodes]: HelpStartConceptsDdc
+[Add Alert]: HelpUiDialogsAddalert

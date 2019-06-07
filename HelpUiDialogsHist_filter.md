@@ -43,7 +43,7 @@ A list of 'exclude' regex patterns (one per line) - if specified then any urls t
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td> <a href="HelpUiTabsHistory" rel="nofollow">History tab</a></td>
-   <td>Filter toolbar button: <img src="https://github.com/zaproxy/zap-core-help/wiki/images/16/054.png" align="bottom" width="16" height="16" /></td>
+   <td>Filter toolbar button: <img src="images/16/054.png" align="bottom" width="16" height="16" /></td>
   </tr> 
  </tbody>
 </table>

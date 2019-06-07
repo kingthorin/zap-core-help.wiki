@@ -23,19 +23,13 @@ This screen allows you to setup the requirements of some of the WebDrivers.
    <td>ChromeDriver</td> 
    <td>This allows you to select the location of ChromeDriver.</td> 
    <td align="center">The path to the bundled WebDriver, if available.</td> 
-   <td>Key: <code>selenium.chromeDriver</code><br />Value: file system path to the ChromeDriver</td> 
+   <td>Key: <code>selenium.chromeDriver</code><br>Value: file system path to the ChromeDriver</td> 
   </tr> 
   <tr> 
    <td>geckodriver</td> 
    <td>This allows you to select the location of geckodriver (Firefox driver).</td> 
    <td align="center">The path to the bundled WebDriver, if available.</td> 
-   <td>Key: <code>selenium.firefoxDriver</code><br />Value: file system path to the geckodriver</td> 
-  </tr> 
-  <tr> 
-   <td>IEDriverServer</td> 
-   <td>This allows you to select the location of IEDriverServer.</td> 
-   <td align="center">The path to the bundled WebDriver, if available.</td> 
-   <td>Key: <code>selenium.ieDriver</code><br />Value: file system path to the IEDriverServer</td> 
+   <td>Key: <code>selenium.firefoxDriver</code><br>Value: file system path to the geckodriver</td> 
   </tr> 
   <tr> 
    <th colspan="4">Binaries</th> 
@@ -44,13 +38,13 @@ This screen allows you to setup the requirements of some of the WebDrivers.
    <td>Firefox</td> 
    <td>This allows you to select the location of Firefox binary (for example, to use a version other than the system default).</td> 
    <td align="center">(None)</td> 
-   <td>Key: <code>selenium.firefoxBinary</code><br />Value: file system path to the Firefox binary</td> 
+   <td>Key: <code>selenium.firefoxBinary</code><br>Value: file system path to the Firefox binary</td> 
   </tr> 
   <tr> 
    <td>PhantomJS</td> 
    <td>This allows you to select the location of PhantomJS binary.</td> 
    <td align="center">(None)</td> 
-   <td>Key: <code>selenium.phantomJsBinary</code><br />Value: file system path to the PhantomJS binary</td> 
+   <td>Key: <code>selenium.phantomJsBinary</code><br>Value: file system path to the PhantomJS binary</td> 
   </tr> 
  </tbody>
 </table>

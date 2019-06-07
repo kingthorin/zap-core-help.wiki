@@ -1,6 +1,6 @@
-# Scripts #
+# Script Console #
 
-The ZAP Script Add-on allows you to run scripts that can be embedded within ZAP and can access internal ZAP data structures.
+The Script Console add-on allows you to run scripts that can be embedded within ZAP and can access internal ZAP data structures.
 It supports any scripting language that supports JSR 223 (http://www.jcp.org/en/jsr/detail?id=223) , including:
 
  *  ECMAScript / Javascript (using [Nashorn engine][], included by default)
@@ -12,7 +12,7 @@ It supports any scripting language that supports JSR 223 (http://www.jcp.org/en/
 
 **WARNING - scripts run with the same permissions as ZAP, so do not run any scripts that you do not trust!**
 
-## Script types ##
+## Script Types ##
 
 Different types of scripts are supported:
 
@@ -33,7 +33,6 @@ Targeted scripts can be invoked by right clicking on a record in the Sites or Hi
 
 All scripting languages can be used for all script types, but only those languages that have been downloaded from the ZAP Marketplace will typically have templates. However you may well be able to adapt a template for another language.
 If your favourite language is not available on the Marketplace then please raise a new issue via the "Online/Report an issue" menu item.
-In the meantime you can just place the relevant jars in the 'lib' directory (not the 'plugin' directory) and restart ZAP.
 
 
 ## Global Variables ##
@@ -49,7 +48,9 @@ Variables can be shared between separate invocations of the same script via the 
 For example in Javascript you can use this class as follows:
 
 `org.zaproxy.zap.extension.script.ScriptVars.setScriptVar(this.context, "var.name","value") org.zaproxy.zap.extension.script.ScriptVars.getScriptVar(this.context, "var.name")`
-Note that these methods are only usable from scripting languages that provide access to the ScriptContext (like Javascript).
+Note that these methods are only usable from scripting languages that provide access to the ScriptContext (like Javascript). For other scripting languages (in ZAP versions after 2.7.0) the variables can be accessed/set by manually specifying the name of the script:
+
+`org.zaproxy.zap.extension.script.ScriptVars.setScriptVar("ScriptName", "var.name","value") org.zaproxy.zap.extension.script.ScriptVars.getScriptVar("ScriptName", "var.name")`
 
 ## See also ##
 

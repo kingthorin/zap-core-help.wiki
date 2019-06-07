@@ -31,12 +31,6 @@ The 'selenium' API allows to set and view the paths to the required WebDrivers a
    <td>Returns the current path to Firefox driver (geckodriver)</td> 
   </tr> 
   <tr> 
-   <td>optionIeDriverPath</td> 
-   <td>view</td> 
-   <td></td> 
-   <td>Returns the current path to IEDriverServer</td> 
-  </tr> 
-  <tr> 
    <td>optionPhantomJsBinaryPath</td> 
    <td>view</td> 
    <td></td> 
@@ -59,12 +53,6 @@ The 'selenium' API allows to set and view the paths to the required WebDrivers a
    <td>action</td> 
    <td>String*</td> 
    <td>Sets the current path to Firefox driver (geckodriver)</td> 
-  </tr> 
-  <tr> 
-   <td>setOptionIeDriverPath</td> 
-   <td>action</td> 
-   <td>String*</td> 
-   <td>Sets the current path to IEDriverServer</td> 
   </tr> 
   <tr> 
    <td>setOptionPhantomJsBinaryPath</td> 

@@ -22,6 +22,8 @@ Allows to select the enabled Fuzzer HTTP Processor scripts. The scripts allow yo
  *  Set custom ‘state’ messages in the [Fuzzer tab][]
  *  Raise alerts
 
+Scripts can include both Required and Optional parameters the values for which the user will be prompted to provide when the Processor is added to the fuzzer. The parameter names are defined within the script(s) via the methods `getRequiredParamsNames` and `getOptionalParamsNames`, each of which simply return an array of strings representing the parameters names.
+
 ### Payload Reflection Detector ###
 
 Indicates in the State column of results table if one of the injected payloads were found in the response, using "![reflected_icon.png][] Reflected".
@@ -66,4 +68,4 @@ Other add-ons can define additional HTTP Message Processors.
 
 
 [Fuzzer tab]: HelpAddonsFuzzTab
-[reflected_icon.png]: https://github.com/zaproxy/zap-core-help/wiki/images/reflected_icon.png
+[reflected_icon.png]: images/reflected_icon.png

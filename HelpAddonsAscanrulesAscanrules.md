@@ -68,6 +68,11 @@ This rule submits a series of requests with external URLs as parameter values an
 
 This rule checks to see what OS the server is running on, then sends requests with a corresponding HTML SSI directive as a parameter value. If the response body matches a pattern indicating the SSI was successful, an alert is raised and the scanner returns immediately.
 
+## Source Code Disclosure - /WEB-INF ##
+
+Exploit the presence of an unprotected /WEB-INF folder to download and decompile Java classes, to disclose Java source code.
+**Note:** Currently not supported on Java 9 and above.
+
 ## SQL Injection ##
 
 This scanner scans for SQL Injection vulnerabilities in an RDBMS-independent fashion, by attacking url parameters and form parameters with fragments of valid and invalid SQL syntax, using error based, boolean based, Union based, and stacked query SQL Injection techniques.

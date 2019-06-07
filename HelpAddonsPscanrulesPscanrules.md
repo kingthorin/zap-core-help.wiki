@@ -5,12 +5,33 @@ The following release quality passive scan rules are included in this add-on:
 ## Application Errors ##
 
 Check server responses for HTTP 500 - Internal Server Error type responses or those that contain a known error string.
+At HIGH Threshold don’t alert on HTTP 500 (but do for other error patterns).
+For Internal Server Error (HTTP 500) the Alert is set to Low risk and in other case it is set to Medium risk.
 
 ## Cache Control ##
 
 Checks "Cache-Control" and "Pragma" response headers against general industry best practice settings for protection of sensitive content.
 At MEDIUM and HIGH thresholds only non-error or non-redirect text responses (excluding JavaScript) are considered.
 At LOW threshold all responses apart from images and CSS are considered including errors and redirects.
+
+## Charset Mismatch ##
+
+This check identifies responses where the HTTP Content-Type header declares a charset different from the charset defined by the body of the HTML or XML. When there's a charset mismatch between the HTTP header and content body Web browsers can be forced into an undesirable content-sniffing mode to determine the content's correct character set.
+
+The scanner handles various conditions depending on the Threshold set for the scanner, as follows:
+
+ *  All Thresholds:
+    
+     *  Header Versus Meta Content-Type Charset - The declaration in the HTTP Content-Type header doesn't match what is declared in a META Content-Type tag.
+     *  Header Versus Meta Charset - The declaration in the HTTP Content-Type header doesn't match what is declared in a META Charset tag.
+ *  Low Threshold:
+    
+     *  Meta Content-Type Charset Missing - The response doesn't contain a META Content-Type declaration, which may overlook older clients.
+     *  Meta Charset Versus Meta Content-Type Charset - The response contains both a META Content-Type declaration and a META Charset declaration, and they don't match.
+
+Further reference:
+[http://www.w3.org/TR/html401/charset.html\#h-5.2.2][http_www.w3.org_TR_html401_charset.html_h-5.2.2]
+[http://www.w3.org/TR/html5/document-metadata.html\#charset][http_www.w3.org_TR_html5_document-metadata.html_charset]
 
 ## Content Type Missing ##
 
@@ -19,6 +40,10 @@ Raises an alert if the response is lacking a Content-Type header or if the heade
 ## Cookie HttpOnly ##
 
 Ensures that as cookies are set they are flagged HttpOnly. The HttpOnly flag indicates to browsers that the cookie being set should be acted upon by client side script (such as JavaScript).
+
+## Cookie - Loosely Scoped ##
+
+Cookies can be scoped by domain or path. This check is only concerned with domain scope.The domain scope applied to a cookie determines which domains can access it. For example, a cookie can be scoped strictly to a subdomain e.g. www.nottrusted.com, or loosely scoped to a parent domain e.g. nottrusted.com. In the latter case, any subdomain of nottrusted.com can access the cookie. Loosely scoped cookies are common in mega-applications like google.com and live.com.
 
 ## Cookie Secure Flag ##
 
@@ -32,11 +57,34 @@ Allowed Cross-Domain scripts:
  *  Any script with a non-empty "integrity" attribute is ignored - the integrity value is not checked as this will be checked by the browser
  *  At MEDIUM and HIGH thresholds if a script URL falls within a context that also includes the URL of the base message no alerts will be raised.
 
+## CSP Scanner ##
+
+The Content Security Policy (CSP) Scanner adds a passive scan rule which parses and analyzes CSP headers for potential misconfiguration or weakness. This scanner leverages Shape Security's [Salvation][] library to perform it's parsing and assessment of CSPs.
+
+## CSRF Countermeasures ##
+
+This scanner identifies "potential" vulnerabilities with the lack of known CSRF countermeasures in pages with forms.
+At HIGH alert threshold only scans messages which are in scope.
+Post 2.5.0 you can specify a comma separated list of identifiers in the `rules.csrf.ignorelist` parameter via the Options 'Rule configuration' panel. Any FORMs with a name or ID that matches one of these identifiers will be ignored when scanning for missing Anti-CSRF tokens. Only use this feature to ignore FORMs that you know are safe, for example search forms.
+
 ## Header XSS Protection ##
 
 Checks for the existence of and value/setting of the X-XSS-Protection header. This response header can be used to configure a user-agent's built-in reflective XSS protection.
 At MEDIUM and HIGH thresholds only non-error or non-redirect HTML responses are considered.
 At LOW threshold all text responses are considered including errors and redirects.
+
+## Information Disclosure: Debug Errors ##
+
+This passive scanner checks the content of web responses for known Debug Error message fragments. Access to such details may provide a malicious individual with means by which to further abuse the web site. They may also leak data not specifically meant for end user consumption.
+Note: Javascript responses are only assessed at LOW threshold.
+
+## Insecure Authentication ##
+
+HTTP basic or digest authentication has been used over an unsecured connection. The credentials can be read and then reused by someone with access to the network.
+
+## Insecure JSF ViewState ##
+
+The response at the following URL contains a ViewState value that has no cryptographic protections.
 
 ## Mixed Content ##
 
@@ -51,6 +99,15 @@ This passive scanner may generate false positives in the case of larger dotted n
 ## Session Id in URL Rewrite ##
 
 This scanner checks for the existence of session token type parameters being rewritten to the URL. To help reduce false positives the scanner checks the length of the token value, if the value of the parameter is not greater than 8 characters in length then the parameter is ignored (i.e.: survey?sId=5 would not be flagged as vulnerable).
+
+## VIEWSTATE ##
+
+Attempts to identify VIEWSTATE parameters and analyze said parameters for various best practices or protective measures such as:
+
+ *  Those based on ASP.NET 1.0 and 1.1.
+ *  VIEWSTATE Lacking signature.
+ *  Split VIEWSTATE.
+ *  VIEWSTATE containing email or IP patterns.
 
 ## X-Content-Type-Options ##
 
@@ -72,3 +129,8 @@ The following conditions may result in an alert:
  *  **X-Frame-Options Setting Malformed:**  The header is present with no value, or the value is not as expected (i.e.: other than "DENY", "SAMEORIGIN", or "ALLOW-FROM").
 
 By default no alerts will be raised in the response includes a Content-Security-Policy 'frame-ancestors' element as this take precedence over the X-Frame-Options header. However at LOW threshold the above issues will still be reported but at a LOW risk.
+
+
+[http_www.w3.org_TR_html401_charset.html_h-5.2.2]: http://www.w3.org/TR/html401/charset.html#h-5.2.2
+[http_www.w3.org_TR_html5_document-metadata.html_charset]: http://www.w3.org/TR/html5/document-metadata.html#charset
+[Salvation]: https://github.com/shapesecurity/salvation

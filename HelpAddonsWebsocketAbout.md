@@ -2,13 +2,26 @@
 
 ## Source Code ##
 
-https://github.com/zaproxy/zap-extensions/tree/master/src/org/zaproxy/zap/extension/websocket
+https://github.com/zaproxy/zap-extensions/tree/master/addOns/websocket
 
 ## Authors ##
 
 ZAP Dev Team
 
 ## History ##
+
+### Version 19 - 2019-06-07 ###
+
+ *  Fix exceptions when handling/dispatching events.
+ *  Add wrapper to websocket API responses.
+ *  Fix exception when handling API request with no API implementor.
+ *  Correct output stream used in server mode.
+ *  Add support for 'other' API operations.
+ *  Handle API options.
+ *  Validate the Origin for API connections.
+ *  Generate websocket events.
+ *  Add break API endpoints.
+ *  Scale fonts and icons correctly
 
 ### Version 18 - 2018/08/01 ###
 

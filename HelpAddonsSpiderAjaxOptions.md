@@ -10,7 +10,7 @@ This screen allows you to configure the [AJAX Spider][] options. The AJAX Spider
 <table> 
  <tbody>
   <tr> 
-   <th colspan="3"><br />Configuration Options</th> 
+   <th colspan="3"><br>Configuration Options</th> 
   </tr> 
   <tr> 
    <th>Field</th> 
@@ -19,8 +19,8 @@ This screen allows you to configure the [AJAX Spider][] options. The AJAX Spider
   </tr> 
   <tr> 
    <td>Browser</td> 
-   <td>AJAX Spider relies on an external browser to crawl the targeted site. You can specify which one you want to use. For more details on supported browsers refer to &quot;Selenium&quot; add-on help pages.</td> 
-   <td align="center">Firefox</td> 
+   <td>AJAX Spider relies on an external browser to crawl the targeted site. You can specify which one you want to use. For more details on supported browsers refer to "Selenium" add-on help pages.</td> 
+   <td align="center">Firefox Headless</td> 
   </tr> 
   <tr> 
    <td>Number of Browser Windows to Open</td> 
@@ -64,12 +64,12 @@ This screen allows you to configure the [AJAX Spider][] options. The AJAX Spider
   </tr> 
   <tr> 
    <td>Click Default Elements Only</td> 
-   <td>When enabled, only elements &quot;a&quot;, &quot;button&quot; and &quot;input&quot; will be clicked during crawl. Otherwise, it uses the table below to determine which elements will be clicked. For more in depth analysis, disable this and configure the clickable elements in the table.</td> 
+   <td>When enabled, only elements "a", "button" and "input" will be clicked during crawl. Otherwise, it uses the table below to determine which elements will be clicked. For more in depth analysis, disable this and configure the clickable elements in the table.</td> 
    <td align="center">True</td> 
   </tr> 
   <tr> 
    <td>Select elements to click during crawl (table)</td> 
-   <td>The list of elements to crawl. This table only applies when &quot;click default elements only&quot; is not enabled. Use &quot;enable all&quot; for a more in depth analysis, though it may take somewhat longer.</td> 
+   <td>The list of elements to crawl. This table only applies when "click default elements only" is not enabled. Use "enable all" for a more in depth analysis, though it may take somewhat longer.</td> 
    <td align="center">All enabled</td> 
   </tr> 
  </tbody>

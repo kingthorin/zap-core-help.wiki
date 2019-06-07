@@ -4,15 +4,18 @@ The Scripts Console allows you to write scripts which run within ZAP.
 It is made up of:
 
  *  A toolbar
- *  An area in which you can write your scripts
- *  A area for debug and error messages
+ *  A text area (top) in which you can write your scripts
+ *  An output text area (bottom) for debug and error messages, with "print" statements.
 
 You can run 'Stand alone' scripts from within this tab using the 'Run' button on the tab toolbar.
 All other types of scripts will be run when enabled or if explicitly invoked.
 
-To create a new script of to load or switch scripts see the [The Scripts 'tree' tab][The Scripts _tree_ tab].
+To create a new script or to load or switch scripts see the [The Scripts 'tree' tab][The Scripts _tree_ tab].
 
 Right-click in the script area for display and editing options.
+
+In ZAP versions after 2.7.0 if the script currently displayed in the console is changed by another program then you will be given the option to keep the script in the console or replace it with the changed script.
+If a script is changed by another program when it is not being displayed and has not previously been changed in the script console then that script will loaded and the new contents will be used when the script is run.
 
 Templates can be viewed in the console but cannot be edited.
 

@@ -36,6 +36,6 @@ This will bring up the *Add Break Point dialog* which allows you to set up a cus
 
 
 [Mozilla_s BrowserQuest]: http://browserquest.mozilla.org/
-[handshake.png]: https://github.com/zaproxy/zap-core-help/wiki/images/handshake.png
-[054.png]: https://github.com/zaproxy/zap-core-help/wiki/images/054.png
-[break_add.png]: https://github.com/zaproxy/zap-core-help/wiki/images/break_add.png
+[handshake.png]: images/handshake.png
+[054.png]: images/054.png
+[break_add.png]: images/break_add.png

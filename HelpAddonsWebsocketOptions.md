@@ -12,8 +12,8 @@ If you want to ignore just one specific channel, check out the WebSocket specifi
 
 In the *Break* toolbar, there are two buttons:
 
- *  ![105.png][]  *Set break on all requests*
- *  ![106.png][]  *Set break on all responses*
+ *  ![105.png][] *Set break on all requests*
+ *  ![106.png][] *Set break on all responses*
 
 When you enable this option, then all outgoing (respectively incoming) WebSocket messages are also caught by these control buttons.
 
@@ -36,6 +36,6 @@ Allows to remove the HTTP header `Sec-WebSocket-Extensions` from handshake messa
 This option should always be enabled unless the client or the server under test requires them. The WebSocket messages might not be correctly processed by ZAP when extensions are used.
 
 
-[105.png]: https://github.com/zaproxy/zap-core-help/wiki/images/105.png
-[106.png]: https://github.com/zaproxy/zap-core-help/wiki/images/106.png
+[105.png]: images/105.png
+[106.png]: images/106.png
 [WebSocket tab]: HelpAddonsWebsocketTab

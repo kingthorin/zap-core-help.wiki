@@ -6,11 +6,14 @@ Payload generators generate the raw attacks that the fuzzer submits to the targe
 
 The following types of generators are provided by default:
 
+ *  Empty/Null - generates the selected payload multiple times, leaving the message without changes. This payload generator is useful to send multiple messages that are later processed, for example, with a [Fuzzer HTTP Processor (Script)][Fuzzer HTTP Processor _Script].
  *  File - select any local file for one off attacks
  *  File Fuzzers - select any combination of the fuzzing files registered with ZAP, eg via add-ons like fuzzdb
+ *  Numberzz - allows to easily generate a sequence of numbers, with custom increment
  *  Regex - generate attacks based on regex patterns
  *  Strings - raw strings, which can be entered manually or pasted in
  *  Script - custom scripts that can generate any payloads required
+ *  Json - generate attacks by fuzzing the provided json
 
 You can write custom payload generator scripts - these can supply any payloads that you need.
 
@@ -43,4 +46,5 @@ The 'Processors...' button launches the [Payload Processors dialog][] which allo
 
 
 [fuzzing]: HelpAddonsFuzzConcepts
+[Fuzzer HTTP Processor _Script]: HelpAddonsFuzzHttpmessageprocessors
 [Payload Processors dialog]: HelpAddonsFuzzProcessors

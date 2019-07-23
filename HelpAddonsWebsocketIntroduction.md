@@ -21,6 +21,7 @@ ZAP is able to:
  *  intercept and show WebSocket messages
  *  set breakpoints on specific types of WebSocket messages
  *  fuzz WebSocket messages (send lots of invalid or unexpected data to a browser or server)
+ *  passively scan WebSocket messages and raise alerts with scripts
 
 WebSocket messages are displayed within the [WebSockets tab][].
 

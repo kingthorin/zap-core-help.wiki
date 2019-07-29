@@ -42,7 +42,7 @@ It include the following screens:
   </tr> 
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
-   <td><a href="HelpUiDialogsOptionsCertificate" rel="nofollow">Certificate</a></td>
+   <td><a href="HelpUiDialogsOptionsCertificate" rel="nofollow">Client Certificate</a></td>
    <td></td>
   </tr> 
   <tr>

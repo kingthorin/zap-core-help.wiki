@@ -6,6 +6,11 @@ The following releases have been made:
  <tbody>
   <tr>
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td><a href="HelpReleases2_8_0" rel="nofollow">2.8.0</a></td>
+   <td>bug fix and enhancement release</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
    <td><a href="HelpReleases2_7_0" rel="nofollow">2.7.0</a></td>
    <td>bug fix and enhancement release</td>
   </tr> 

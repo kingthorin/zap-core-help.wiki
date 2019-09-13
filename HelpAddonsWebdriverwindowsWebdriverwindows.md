@@ -2,8 +2,8 @@
 
 The Windows WebDrivers add-on provides WebDrivers for the following browsers:
 
- *  Chrome - ChromeDriver 76.0.3809.68
- *  Firefox - geckodriver 0.24.0
+ *  Chrome - ChromeDriver 77.0.3865.40
+ *  Firefox - geckodriver 0.25.0
 
 ## See also ##
 

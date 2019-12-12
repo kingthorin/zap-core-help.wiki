@@ -2,7 +2,7 @@
 
 The Linux WebDrivers add-on provides WebDrivers for the following browsers:
 
- *  Chrome - ChromeDriver 78.0.3904.70
+ *  Chrome - ChromeDriver 79.0.3945.36
  *  Firefox - geckodriver 0.26.0
 
 ## See also ##

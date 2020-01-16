@@ -1,5 +1,1 @@
-# Getting Started Guide #
-
-This add-on adds a "Getting Started Guide" link to the Help menu which opens the ZAP Getting Started Guide.
-
-The guide is in PDF format to make it more suitable for printing.
+[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/getting-started-guide/)

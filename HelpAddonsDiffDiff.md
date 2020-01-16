@@ -1,5 +1,1 @@
-# Diff #
-
-The Diff add-on allows you to compare 2 requests or responses.
-
-It is typically accessed via right click menu items.
+[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/diff/)

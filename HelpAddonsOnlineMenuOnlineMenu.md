@@ -1,3 +1,1 @@
-# Online Menu #
-
-This add-on adds the standard 'online' menu items which link to online ZAP resources.
+[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/online-menu/)
